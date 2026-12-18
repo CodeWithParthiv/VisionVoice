@@ -1,0 +1,9 @@
+model,device,n,mean_ms,median_ms,std_ms
+blip-base,cuda,100,194.3,194.0,54.8
+blip-base,cpu,20,1905.0,1876.5,466.4
+blip-large,cuda,100,320.5,321.8,27.5
+blip-large,cpu,20,3683.1,3629.1,314.3
+git-base-coco,cuda,100,469.0,478.2,57.8
+git-base-coco,cpu,20,6276.2,6113.5,731.8
+vit-gpt2,cuda,100,120.7,121.0,16.1
+vit-gpt2,cpu,20,905.5,883.2,133.5

@@ -1,0 +1,23 @@
+                         CHAIR_s        p_vs_C        
+lexicon                     orig  ours    orig    ours
+mode     config grounder                              
+describe C      none        19.4  17.4     NaN     NaN
+         C+T    clip        40.6  40.4  0.0000  0.0000
+                detr        34.8  34.6  0.0000  0.0000
+                detr-hp     27.8  27.4  0.0004  0.0000
+         C+T+V  clip        32.4  31.4  0.0000  0.0000
+                detr        27.6  26.6  0.0010  0.0001
+                detr-hp     20.4  19.2  0.7269  0.4635
+         C+V    clip        11.6   9.0  0.0000  0.0000
+                detr        11.2   8.6  0.0000  0.0000
+                detr-hp     10.2   7.4  0.0000  0.0000
+story    C      none        15.8  15.4     NaN     NaN
+         C+T    clip        30.4  30.2  0.0000  0.0000
+                detr        27.4  27.8  0.0000  0.0000
+                detr-hp     25.2  24.4  0.0000  0.0000
+         C+T+V  clip        22.6  20.6  0.0036  0.0255
+                detr        18.0  15.0  0.3553  0.9219
+                detr-hp     15.0  11.6  0.7750  0.0728
+         C+V    clip        10.4   7.4  0.0000  0.0000
+                detr         9.2   5.4  0.0000  0.0000
+                detr-hp      8.0   4.2  0.0000  0.0000

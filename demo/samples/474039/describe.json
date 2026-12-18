@@ -1,0 +1,26 @@
+{
+ "image_id": 474039,
+ "mode": "describe",
+ "caption": "a baby laying next to a brown teddy bear.",
+ "tags": [
+  "teddy bear",
+  "person"
+ ],
+ "draft": "The baby is positioned on one side of a large, plush brown teddy bear. The teddy bear is resting against the edge of a soft, white blanket, which covers part of the bed or cot.",
+ "narration": "The baby is lying on the ground with a brown teddy bear nearby. The teddy bear is positioned on one side of the baby.",
+ "verification": {
+  "retries": 1,
+  "pruned": 0,
+  "flagged": [
+   "bed"
+  ]
+ },
+ "timings_s": {
+  "caption": 0.406,
+  "grounding": 0.171,
+  "llm": 1.452,
+  "verify": 0.992,
+  "tts": 0.186,
+  "total": 3.206
+ }
+}

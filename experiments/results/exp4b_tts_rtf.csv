@@ -1,0 +1,6 @@
+tts,device,n,RTF,RTF_mean,RTF_std
+mms-vits,cuda,30,0.0214,0.0211,0.0015
+mms-vits,cpu,30,0.1906,0.1878,0.013
+speecht5,cuda,30,0.1234,0.123,0.0024
+speecht5,cpu,30,0.4283,0.4409,0.0516
+sapi5,cpu,30,0.0028,0.0029,0.0008

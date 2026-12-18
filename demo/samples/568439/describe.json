@@ -1,0 +1,25 @@
+{
+ "image_id": 568439,
+ "mode": "describe",
+ "caption": "a double decker bus driving down a city street.",
+ "tags": [
+  "person",
+  "bus",
+  "backpack"
+ ],
+ "draft": "The double-decker bus is moving down a busy city street, with tall buildings on either side casting shadows as it passes by.",
+ "narration": "The double-decker bus is moving down a busy city street, with tall buildings on either side casting shadows as it passes by.",
+ "verification": {
+  "retries": 0,
+  "pruned": 0,
+  "flagged": []
+ },
+ "timings_s": {
+  "caption": 0.405,
+  "grounding": 0.15,
+  "llm": 0.918,
+  "verify": 0.001,
+  "tts": 0.163,
+  "total": 1.638
+ }
+}

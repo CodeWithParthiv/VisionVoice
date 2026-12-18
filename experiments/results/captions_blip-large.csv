@@ -1,0 +1,501 @@
+image_id,caption,clipscore,refclipscore
+504711,there is a piece of chocolate cake on a plate with a fork,0.80179584,0.8818795
+475678,there are many pieces of luggage that are sitting on the floor,0.826189,0.8652002
+580418,there are three cows walking down the street in front of a car,0.74832374,0.8209032
+190841,there is a man riding a skateboard on a ramp in the street,0.7196712,0.8118251
+202445,there is a cat that is laying on a bed in the dark,0.76938987,0.7921303
+423104,they are playing frisbee on the field at night time,0.75728345,0.7713392
+512776,there is a baseball player holding a catchers mitt on a baseball field,0.7556644,0.79342705
+422886,there is a man that is eating a hot dog with cheese on it,0.79701066,0.8723885
+352760,there is a man that is jumping in the air on skis,0.85256207,0.8832115
+407868,there is a man that is flying a kite in the park,0.88849306,0.93051857
+528578,there is a view of big ben and the houses of parliament from across the river,0.75936496,0.82040113
+222317,there is a dog that is laying on a couch under a blanket,0.73968977,0.8209336
+107087,there is a black cat sitting in the passenger seat of a car,0.8975829,0.9139163
+133244,there is a male tennis player that is playing on the court,0.7316458,0.7972594
+311883,there is a train that is going down the tracks near a railroad crossing,0.75950295,0.8387002
+226883,there is a horse that is standing in the grass by a building,0.72964287,0.8127785
+98633,there is a piece of cake on a plate with strawberries on it,0.70532924,0.79038376
+279714,there is a sticker on a pole in the middle of the street,0.7362152,0.7828163
+154358,"there is a living room with a couch, chairs, and a table in it",0.6990961,0.8010938
+109798,there are three donuts that are sitting on a plate on a table,0.75840163,0.8053643
+16502,there is a sheep that is standing on top of a rock,0.85293084,0.9113025
+474039,there is a baby that is laying next to a teddy bear,0.7936993,0.81381685
+442161,there are three people that are drinking wine together at the bar,0.7185925,0.81262255
+110721,there is a large airplane that is parked at the airport,0.6828886,0.7849671
+99039,there is a woman sitting at a table with two plates of pizza and a glass of wine,0.7920362,0.8194995
+572303,there is a train that is sitting on the tracks near a tree,0.7380142,0.815119
+31749,there is a doll that is sitting next to a clock on a table,0.8353902,0.86790067
+283070,there is an orange that is cut in half on a wooden table,0.74798226,0.81000423
+297595,there is a man riding a wave on a surfboard in the ocean,0.6697976,0.7875151
+94185,there is a large teddy bear that is outside of a store,0.7270882,0.81136966
+553664,there is a red laptop computer sitting on a desk in front of a bookshelf,0.7351022,0.7673141
+139260,there is a banana split with whipped cream and a cherry on top,0.90338236,0.9402568
+169356,there is a man that is doing a trick on a skateboard,0.70611626,0.7917942
+237864,there is a baby elephant walking next to an adult elephant on a dirt field,0.8777493,0.85848624
+84650,there is a cat sitting on top of a piece of luggage on the floor,0.8299858,0.87532544
+331569,there is a glass of milkshake and two strawberries on a plate,0.7817364,0.84413284
+166509,there is a red traffic light that is on the side of the road,0.70217067,0.76715755
+577976,there is a truck that is parked on the side of the road,0.56914425,0.68101984
+577932,there are two people that are walking down the street with their bikes,0.6817114,0.7877516
+311789,there is a black and white cat laying on a desk next to a laptop,0.7538217,0.7877178
+62025,"there is a bathroom with a sink, toilet, and bathtub in it",0.73904634,0.83196855
+570471,there is a man and a woman that are cutting a cake together,0.738448,0.8012177
+443426,there is a man that is sitting in a chair with a tie on,0.6937048,0.7709129
+427655,there are two people riding in a horse drawn carriage down the street,0.74797714,0.8167651
+476215,black and white photograph of a man plowing a field with horses,0.8597226,0.8378364
+217060,there is a small plane flying in the sky with smoke coming out of it,0.7343522,0.82081646
+85823,there are two zebras that are eating grass together in the field,0.8393098,0.8848074
+478393,bedspread with a cat and a teddy bear laying on top of it,0.8245599,0.8537225
+213605,there is a bus that is driving down the street in front of a building,0.72156143,0.8099503
+173033,there is a black bear and a baby bear in a glass case,0.81962675,0.842277
+446207,there is a digital camera sitting next to a digital camera on a table,0.7448676,0.82572603
+193348,there is a young boy brushing his teeth with a toothbrush,0.84943056,0.9039999
+23230,there are many ducks swimming in the water near the shore,0.7412586,0.8078827
+557501,there are two sinks in a public restroom with blue and white tiles on the walls,0.79764515,0.8047371
+42178,there is a train that is traveling down the tracks in the fog,0.64270884,0.75804937
+173302,there are two people sitting at a table in a restaurant,0.65223306,0.74369824
+475484,there is a parking meter on the side of the road near a traffic light,0.7734667,0.8363199
+384616,there is a red fire hydrant sitting in the middle of a field,0.9155632,0.89214194
+308799,there is a kitchen with black cabinets and a stainless steel stove,0.7753886,0.81953186
+272416,there is a toilet that is in the bathroom with a hose,0.7687878,0.8352827
+116362,there is a bowl of food that is sitting on a table,0.67998296,0.79111093
+261712,there are two giraffes standing next to each other in a fenced in area,0.90418684,0.8920652
+373382,there is a male tennis player that is serving the ball,0.78427947,0.85024375
+356428,there is a man that is standing in front of a display of food,0.68895984,0.7456534
+491497,there is a white chair in front of a television in a living room,0.8577168,0.87427855
+22969,there are two giraffes standing next to each other in a fenced in area,0.8938943,0.8968314
+356427,there is a man standing next to a pile of luggage at a train station,0.9076352,0.9398332
+169076,there is a dog that is laying down in front of a tv,0.76537097,0.8316506
+375763,there are many sheep that are standing in the grass together,0.7069931,0.80967486
+386210,there is a display of fruit and grass in the window of a store,0.9340876,0.95106256
+392228,there is a clock on the top of a building with a weather vane on top of it,0.90668553,0.9052215
+2592,there is a coffee mug with a skull and crossbone on it next to a knife on a glass table,1.0133098,0.9454652
+140658,there is a large stone building with a clock on the top of it,0.72147894,0.8031615
+142472,cars are parked on the side of the road in front of a row of shops,0.76376855,0.80901617
+166426,there is a plate of food and a bottle of beer on the table,0.7670162,0.80756617
+242411,there is a large clock tower on the side of a building,0.77159333,0.84701765
+569565,there is a yellow dump truck driving down the road with other trucks behind it,0.73780596,0.8129059
+147518,"there is a small bathroom with a toilet, sink, and bathtub",0.8157167,0.8760209
+405970,"there is a living room with a couch, coffee table, and television in it",0.69188726,0.775747
+5001,there is a group of people standing around a ribbon cutting a ribbon,0.820671,0.8577174
+185950,skateboarder in mid air doing a trick at a skate park,0.78764737,0.8441863
+177539,there is a man standing on the beach with a surfboard,0.69304466,0.79967767
+439180,there are many people riding horses in a line on the grass,0.7817135,0.822595
+327890,there is a bench that is sitting in the middle of a park,0.7246424,0.81186026
+551350,there is a picnic table and a trash can in the sand,0.70015615,0.76677567
+20571,there are many boats that are docked at the dock in the water,0.7139536,0.8193001
+167240,there is a blue vase with red flowers on it on a table,0.76339066,0.7807283
+288430,there are people on the beach flying kites on a cloudy day,0.867228,0.8776803
+338532,there is a giraffe that is walking around in the dirt,0.7310059,0.8178953
+162732,several soccer players are talking to each other on the field,0.7016541,0.78735965
+554595,there is a man sitting on the beach with a surfboard next to him,0.7939745,0.86643565
+106281,there is a train that is going down the tracks in the city,0.7164032,0.7987829
+82812,people are standing in a train station waiting for the train to arrive,0.66275907,0.7887452
+123633,there is a woman and two children sitting at a table with crayons,0.7848373,0.8129791
+15272,there is a traffic light that is red in the middle of a tree,0.6708182,0.7340447
+279145,there is a bench in the middle of a garden with potted plants,0.8264642,0.8579028
+266768,there are people sitting at a picnic table with a cooler on it,0.80125964,0.8508187
+157767,there are many people standing around a table with food on it,0.6464195,0.7511905
+170191,there is a man standing next to a bed in a hotel room,0.8390179,0.7678074
+135410,there is a ladder leaning up against a parking meter on the side of the road,0.6803076,0.76064545
+236721,"there is a tray of food on a table with a banana, juice, yogurt, and a bagel",0.87775284,0.854496
+207844,there are many people on the beach under umbrellas on a sunny day,0.8307935,0.878522
+133343,there is a man wearing sunglasses and a tie in a room,0.74468195,0.8039704
+502599,there are many airplanes hanging from the ceiling of a building,0.7029115,0.7912862
+201148,there is a train that is going down the tracks near a stop light,0.72054356,0.8070599
+487583,this is a picture of a toilet and a table in a bathroom,0.7324295,0.8060744
+420472,there are two giraffes standing next to each other eating leaves,0.858765,0.8835775
+31817,there is a man sitting on a motor scooter with a helmet on,0.8594717,0.90007883
+131444,there is a man in a suit and tie posing for a picture,0.74906945,0.80937207
+438907,there is a man that is doing a trick on a skateboard,0.69617856,0.805623
+348216,there are many toilets lined up in a row in a room,0.8190758,0.85553527
+568439,there is a man in a suit walking down the street next to a double decker bus,0.87703156,0.90053153
+165518,there is a man riding a motorcycle on a foggy road,0.9559033,0.9680698
+465549,there are two people playing a video game in a living room,0.5916947,0.71905094
+471756,there is a young boy riding a boogie board in the water,0.83698106,0.8802588
+448256,there are three men standing next to a truck with a boat in the back,0.78379166,0.84673345
+203294,there is a bus with a cat face painted on it in a parking lot,0.8140379,0.8662974
+47801,there is a man eating a piece of cake with a fork,0.7439193,0.835575
+165351,there is a white plate topped with pancakes covered in bananas and peanut butter,0.7941126,0.8248258
+18575,there is a plate of food that includes a burger and french fries,0.821963,0.8683817
+115885,there is a cat standing next to a laptop computer on a bed,0.8367387,0.8628759
+480936,there is a woman that is sitting in a chair with a plate of food,0.7939619,0.8497633
+202339,there is a man in a suit and tie carrying a box of luggage,0.90174407,0.82505333
+581062,there is a man riding a skateboard on a concrete ramp,0.6572929,0.766134
+540928,there is a cat that is walking around on a rocking chair,0.7649131,0.8366214
+133418,there is a man that is playing tennis on a clay court,0.7854003,0.8375034
+269314,there is a cat that is sitting in a banana tree,0.82661223,0.8875026
+205401,black and white photo of a sea plane sitting in the water,0.90367925,0.86415374
+190140,there is a man and a dog on a boat in the water,0.8163366,0.8850966
+2532,there is a man that is standing in the snow with skis,0.76027846,0.80346644
+91406,there are four women standing next to each other in front of boxes of pizza,0.74636364,0.8214169
+360564,"there is a bathroom with a toilet, sink, and shower in it",0.80676436,0.8519682
+458410,"there is a living room with a couch, coffee table, and a television in it",0.7399404,0.83136433
+287959,"there is a sandwich with meat, cheese and pickles on a piece of paper",0.73742616,0.78214306
+255165,there is a desk with two computer monitors and a laptop on it,0.80655205,0.88078856
+206994,there is a yellow and red train on the tracks next to a blue bus,0.81900537,0.85772383
+12062,there is a sheep standing next to a pile of wool in a fenced in area,0.8533083,0.85788167
+49761,herd of zebras and wildebeests grazing in a field with flamingos in the background,0.9418582,0.9072128
+32081,female tennis player serving the ball during a match on a grass court,0.82316685,0.83767265
+475387,there is a train that is sitting on the tracks in the station,0.66061735,0.7803355
+148719,there are two trucks that are parked next to each other in the grass,0.65412694,0.7422094
+364322,there are a lot of sheep that are standing together in the grass,0.78961194,0.8523271
+239274,there is a boat that has people on it going into the water,0.6748709,0.77028126
+410496,there is a male tennis player in action on the court,0.7966956,0.85414994
+550322,there is a silver cup with scissors and other items in it on a table,0.85519737,0.879138
+7278,there is a man riding a wave on a surfboard in the ocean,0.640329,0.7719387
+319721,there is a woman that is walking with a horse on the sidewalk,0.5232146,0.6382496
+464824,there is a man that is putting something on a fire hydrant,0.69628805,0.77886367
+568290,there is a red bus that is driving down the street,0.7314353,0.79604965
+400922,there is a sign that says keybank on the side of a building,0.9344597,0.8588422
+195754,there is a living room with a large clock on the wall,0.7609576,0.81290334
+93353,there is a person holding a piece of food in their hand,0.69061196,0.7363203
+143931,there is a large blue bus with a picture of a man on the side of it,0.7062764,0.7690672
+370478,there are two backpacks and a laptop on the floor in a bedroom,0.9233481,0.91789836
+249219,there is a double decker bus that is driving down the street,0.7434017,0.8403488
+323202,this is a picture of a toilet in a bathroom with a magazine on the floor,0.7362819,0.7400558
+294162,there is a white laptop computer sitting on a black couch with a mouse,0.7678335,0.7881589
+503855,yellow and black umbrellas are in the grass in a park,0.90586126,0.92551756
+410735,there is a collage of pictures of a bowl of stew and a bowl of beans,0.6788767,0.7457967
+369442,there is a group of people standing around a herd of sheep,0.7450047,0.8165879
+256518,there is a plate of food on a table with a cup of coffee,0.760949,0.82226336
+134886,there is a plane that is flying in the sky over a field,0.62626845,0.70619726
+8690,there are two little girls petting a goat in a fenced in area,0.8662778,0.8911756
+122672,there is a man riding a surfboard on a wave in the water,0.7756609,0.8654899
+500613,there is a fire truck that is parked in a parking lot,0.73875016,0.83195883
+516601,there are many skiers on a snowy mountain with a blue sky in the background,0.7823788,0.8244105
+482436,there is a man and a woman sitting at a table outside of a restaurant,0.6981139,0.74901605
+509719,there is a small bird standing on the ground next to a large bird,0.732594,0.8149578
+300842,there is a person riding a skateboard with blue wheels,0.79561263,0.83957326
+396518,there is a woman that is sitting in a boat in the water,0.6808087,0.7743532
+183716,there are two little girls that are sitting next to each other,0.69491255,0.8124738
+524456,there is a woman that is typing on a laptop on the desk,0.69088584,0.7842106
+127182,this is a picture of a kitchen with white cabinets and stainless steel appliances,0.75650513,0.81940997
+75612,there are many people standing in a room playing a game on the nintendo wii,0.78276646,0.84516937
+460494,there is a plate of food on a table with a cup of coffee,0.68818057,0.7818304
+474452,there is a no parking anytime sign on the corner of a parking lot,0.8498436,0.8839938
+311392,there are two cows that are standing in the hay together,0.64127654,0.716139
+376284,there is a fire hydrant on the side of the road next to the street,0.7601115,0.8176349
+25986,there are many plates of food on the table ready to be eaten,0.667644,0.7716389
+479953,there is a female soccer player kicking a soccer ball on the field,0.8480512,0.89378566
+287347,there is a man and a woman standing in a kitchen preparing a pizza,0.83069146,0.88340014
+142620,there is a man sitting at a picnic table with a plate of food on it,0.798257,0.86906594
+366711,there is a man that is selling oranges and lemons at a market,0.8507701,0.83727676
+178618,there is an elephant that is walking in the dirt,0.85408187,0.8792635
+160772,there is a large boat in the water with a light house in the background,0.78742206,0.87022257
+53994,there is a parking meter on the side of the street,0.7753067,0.81424767
+445675,there is a giraffe that is standing in the dirt by a body of water,0.8564384,0.8658093
+554328,there are three baseball players standing on the field talking to each other,0.8291807,0.85448754
+64495,there is a parking meter on the side of the street,0.77884847,0.8559279
+105335,there is a person holding a bowl of food that is on a table,0.65572315,0.76472807
+562207,there are three people standing next to an elephant in the water,0.8440772,0.8807237
+357501,there is a pair of gold scissors sitting on a table next to a bag of confetti confetti,0.7942552,0.8229224
+318138,there is a woman that is holding a wii remote in her hand,0.7687701,0.8167982
+201025,there are two elephants that are walking through the woods together,0.79212177,0.84260225
+272364,there are three giraffes that are eating out of a basket,0.78856814,0.8079333
+494863,there is a red train on the tracks next to a car,0.6820165,0.77063304
+146831,there is a young boy riding a skateboard on a ramp,0.74600327,0.84642345
+496409,there is a man that is skiing down a hill in the snow,0.78120995,0.8703997
+125257,there is a man riding a snowboard down a snow covered slope,0.6900418,0.7978551
+170893,there is a dog that is looking at a toilet in a bathroom,0.8480399,0.8723427
+82688,they are two older people playing a video game in the living room,0.65267026,0.7483015
+289415,there are many plates of pizza on a counter with a person in the background,0.79107356,0.8366047
+488270,there is a small plane that is sitting on the sand,0.8654165,0.8950332
+361238,there is a woman that is sitting at a table with a pizza,0.71713245,0.76997
+3845,there is a plate of food on a table with a fork and a glass of water,0.68481505,0.7863976
+1503,there is a laptop computer sitting on a desk with a monitor and keyboard,0.88992,0.9150898
+182805,there is a woman sitting on a blanket with two dogs under an umbrella,0.74362516,0.8280594
+109313,there is a man standing in a living room holding a nintendo wii game controller,0.78934443,0.85266805
+189828,there is a plane that is flying in the sky over some trees,0.7606052,0.85103035
+569825,there is a baseball player standing at home plate waiting for the pitch,0.7327043,0.8135239
+4134,there are two men shaking hands in a room full of people,0.69697905,0.79722637
+251537,"there is a carrot, celery, and onions on a cutting board",0.7474065,0.8181804
+344816,there is a train that is going down the tracks near a bridge,0.69354564,0.8034384
+106235,"this is a living room with a couch, chair, coffee table and lamp",0.81475556,0.85996544
+104455,there is a zebra that is eating some hay in the dirt,0.83219624,0.8651879
+507235,there is a bowl of food on a table with a bowl of soup in the background,0.67025155,0.77366173
+39956,"there is a messy room with a bed, chair, and other items on the floor",0.8101375,0.87095857
+255749,there is a bus that is driving down the street at night,0.80177665,0.8465847
+342397,there is a man that is skiing down a hill in the snow,0.7515254,0.79899037
+100723,several people walking down a street holding signs and a stop sign,0.7417877,0.7699807
+36844,there is a living room with a lot of furniture in it,0.8115988,0.85077304
+460147,there is a lot of traffic on a busy street in the city,0.7601588,0.85001725
+458255,there is a woman laying in bed reading a book with a black cat,0.88253385,0.898127
+130613,"there are three fish on a plate with carrots, potatoes, and carrots",0.7732654,0.7814371
+471450,there are three bears that are walking in the grass together,0.74932706,0.83341795
+553669,there is a man sitting on a bench in a park with flowers in the background,0.89432424,0.8351243
+174482,there is a blue bicycle parked on the side of the street,0.80639315,0.8658831
+95786,there are two vases that are sitting on a table,0.69085485,0.7922091
+188439,there is a truck that has a load of sticks on the back of it,0.7556473,0.829461
+531771,there are two black ovens that are stacked on top of each other,0.7737085,0.805275
+125211,there is a zebra that is standing in the grass near a tree,0.783464,0.8388168
+405972,there are two elephants that are standing next to each other,0.6405389,0.7393579
+407943,there is a black and white photo of a person holding an umbrella,0.6873208,0.7537498
+505942,there are two people standing on the sidewalk next to a street sign,0.7404974,0.7883172
+548780,there are two women sitting on a bench in the middle of a park,0.7687355,0.84560543
+131938,there is a cat sitting on a bed wearing a blue tie,0.76551867,0.8104966
+396903,there is a small red plane that is sitting on the runway,0.78653145,0.8336331
+384666,there are many people skiing down the mountain on the snow,0.7993777,0.87186503
+16958,there is a living room with a fireplace and a chair in it,0.79990387,0.86739427
+409630,there is a laptop computer and a mouse on a desk,0.84168464,0.87117285
+84270,there are many people walking through a mall with luggage,0.7628561,0.8243709
+230983,there is a man that is doing a trick on a skateboard,0.7571832,0.84320045
+565597,slices of pizza on a plate on a table with a checkered tablecloth,0.7856569,0.8502461
+413247,there is a laptop computer sitting on top of a desk next to a bottle of water,0.75475144,0.81219894
+486573,there is a glass vase with flowers in it sitting on a window sill,0.8482598,0.89243937
+530836,there is a picture of a kitchen with a lot of appliances in it,0.76732326,0.8323376
+579655,there is a black and white photo of a woman talking on a cell phone,0.67294115,0.7574649
+579893,there are two street signs on top of a stop sign,0.7105729,0.80232674
+455555,there is a black and white photo of a little girl riding a skateboard,0.76281774,0.81583375
+402433,there is a pizza on a pan with a toy scooter on top of it,0.8864294,0.8529854
+242946,several women sitting at a table with plates of food and chopsticks,0.8026484,0.8818219
+350023,there are many cars that are driving down the street in the city,0.71798706,0.8002145
+429530,there are three vases that have flowers in them on a shelf,0.8207835,0.8383094
+199310,there is a man standing in the grass holding a tennis racket,0.79496926,0.8464828
+473406,there is a little girl sitting on a counter with a plate of food,0.7580328,0.84497505
+571008,there is a stop sign that has been vandalized with graffiti on it,0.8600029,0.90245044
+551304,there is a toilet that is sitting on the floor in the bathroom,0.671674,0.7526916
+349480,there are three teddy bears that are sitting on the grass,0.7084599,0.76273745
+323799,there is a group of people posing for a picture in the park,0.6817056,0.7726877
+261116,there is a woman sitting at a table with plates of food on it,0.77625245,0.78849334
+428454,there is a man that is flying a kite in the snow,0.87037873,0.89297676
+275727,there is a train that is going down the tracks near a platform,0.6692052,0.7774194
+226058,there are two teddy bears that are sitting on a couch,0.8436787,0.89026386
+115898,there is a man in a wet suit riding a wave on a surfboard,0.7825488,0.8516732
+549055,there is a man riding a surfboard on a wave in the ocean,0.7100555,0.8145162
+495146,there is a train that is going over a bridge over a body of water,0.6565423,0.7331897
+397354,there are many people standing in a kitchen with a baby in their arms,0.86254346,0.86965346
+85576,there is a toilet with a roll of toilet paper next to it,0.7752316,0.8361609
+171382,there is a man that is doing a trick on a skateboard in the air,0.74340075,0.8078827
+570834,there is a man that is standing next to a bunch of bikes,0.6090146,0.70920426
+183127,there is a man riding a wave on a surfboard in the ocean,0.6797122,0.7944863
+475365,there is a blue and white train on the tracks next to a bridge,0.7136607,0.78828657
+5992,herd of sheep standing in front of a brick building on a sunny day,0.78451216,0.84807426
+98287,there is a black and white photo of a young boy playing baseball,0.7559201,0.78494644
+350003,there is a fire truck that is parked on the side of the road,0.70683527,0.7858766
+219271,there are many people standing on the side of a mountain road,0.83832234,0.82610893
+553776,there is a man riding a yellow motorcycle down the street,0.7436472,0.835579
+574297,there is a man riding a horse down a dirt road,0.71778685,0.82900196
+224051,there is a bike parked on the side of the road next to a bridge,0.814764,0.8515131
+329455,there are two people sitting at a table with a large pepperoni pizza,0.76823324,0.8132747
+425906,snowboarder in mid air doing a trick in front of a crowd of people,0.78936166,0.8592958
+33114,there is a large airplane that is on the runway with mountains in the background,0.79298407,0.8281364
+229858,there is a baby moose standing next to an adult moose in the woods,0.8706334,0.8679679
+449661,there is a man laying in a hospital bed in a hospital room,0.7612426,0.8131236
+245026,there is a woman sitting at a table with a cake in front of her,0.72172433,0.79552305
+198960,there are three sheep standing together in a fenced in area,0.74623936,0.814945
+185890,there are two women playing a video game in a large room,0.65005004,0.7357499
+89271,there is a cat that is wearing a hat on top of its head,0.7644498,0.8122845
+421834,there is a red bird that is sitting on a bird feeder,0.817908,0.86669767
+238013,black and white photograph of a man playing tennis on a tennis court,0.7466287,0.76146895
+491130,there is a snowboarder that is doing a trick in the snow,0.73110336,0.813126
+10092,there is a bed with a mosquito net over it in a room,0.7723943,0.8223943
+242724,there are two women that are riding horses in the water,0.83423465,0.8880261
+444879,black and white photo of a train on a train track near a platform,0.74020034,0.78285193
+200839,there is a colorful bus that is parked on the side of the road,0.8030767,0.82138854
+308545,there is a young girl riding a horse with a helmet on,0.7815421,0.8267543
+259625,there is an elephant that is standing in a fenced in area,0.8680434,0.90493476
+318080,there are two bears that are playing in the water together,0.7965441,0.85952264
+493442,skier wearing a green jacket and black pants skiing down a snowy slope,0.819194,0.8333716
+94326,there is a statue of a man sitting on a bench reading a newspaper,0.7463491,0.8351893
+478862,there are people standing in front of an airplane on the tarmac,0.656227,0.75286496
+136355,there is a wooden table with a vase of flowers on top of it,0.7410592,0.81379145
+451144,there are two people standing on top of a snow covered mountain,0.7612461,0.8255374
+361506,there is a skateboarder doing a trick on a city street at night,0.8503279,0.890526
+548524,there is a man riding a surfboard on a wave in the ocean,0.739201,0.8309267
+512403,there is a vase with feathers and a book on a shelf,0.79463094,0.84747714
+565045,there is a small child standing in a bathroom next to a shower,0.8507997,0.8664403
+423798,there is a blurry image of a street at night with traffic lights,0.77861965,0.81295943
+7816,there is a man that is riding a motorcycle down the street,0.6890243,0.78192073
+173383,there is a white cake with blue ribbon and flowers on the table,0.83861125,0.813107
+248284,there are two people walking in the snow with an umbrella,0.78303903,0.8396048
+407524,there is a plate of pasta with broccoli and meat on it,0.79336756,0.8403486
+482917,there is a black and white dog sitting on a person ' s legs in front of a tv,0.8550812,0.86134225
+162092,there is a woman that is holding a wii remote in her hand,0.5887796,0.65210277
+272136,there is an old airplane that is on display in a museum,0.72131646,0.77152425
+359677,there is a man that is parasailing in the ocean with a parachute,0.796946,0.7747334
+322724,there is a man riding skis down a snow covered slope,0.72440577,0.8154578
+373353,pedestrians crossing a busy city street with a double decker bus in the background,0.78330386,0.8355823
+230450,there are two parking meters on the side of the road next to a building under construction,0.8285629,0.87781876
+90891,there are many people standing around a bunch of bunches of bananas,0.6711823,0.77540684
+300659,there are four planes flying in formation in the sky with smoke coming out of them,0.7505002,0.83019465
+433134,there is a black and white cat sitting in the grass looking up,0.7951835,0.8558107
+514508,there is a man that is standing in front of a tv,0.5523402,0.67977786
+274219,black and white photograph of a man in a suit and bow tie,0.6721816,0.7380766
+67406,there are two men standing in a field flying a kite,0.95294523,0.95651424
+559348,there is a baseball game in progress with the batter up to bat,0.78639257,0.86278564
+212895,there is a giraffe that is standing in the middle of a field,0.82768315,0.8963004
+281032,there is a man that is cooking some food in the kitchen,0.7082996,0.8154484
+395633,there is a red tug boat in the water with a city in the background,0.85636544,0.86850286
+85772,there is a male tennis player in action on the court,0.8071971,0.8660483
+234807,there are two horses that are standing in the grass near a fence,0.6988186,0.7741003
+431545,there is a baseball player that is running to first base,0.7432595,0.82625574
+80022,there is a man playing tennis on a tennis court with a racket,0.7753682,0.8489282
+462629,there are several old refrigerators outside of a building with graffiti on the walls,0.8470651,0.83768946
+515577,there are two people on skis in the snow on a hill,0.7613543,0.8372405
+98392,there is a large clock tower in the middle of a busy street,0.823408,0.8915898
+374052,there is a man sitting on a park bench surrounded by pigeons,0.92173684,0.947663
+369757,there are many different types of pizzas on display in a glass case,0.8781194,0.9094362
+420916,there are three people sitting on a bench overlooking a mountain lake,0.82597524,0.88663596
+554579,there are three women and a dog standing in front of a christmas tree,0.92077005,0.89766455
+8211,there are two men sitting on a bench in front of a motorcycle,0.7865585,0.7989304
+9590,several people sitting around a table eating food and drinking coffee,0.78646374,0.8391896
+55002,there is a person standing next to a toilet in a bathroom,0.7595717,0.80028814
+44652,there is a small airplane that is flying in the sky,0.67743635,0.80100626
+77460,there are many people flying kites in a field under a cloudy sky,0.7929627,0.8437594
+446117,there is an orange that is sitting on a wooden bench,0.96129715,0.943434
+44068,there is a brown teddy bear sitting on a chair with a red bow tie,0.9367614,0.9163582
+129812,there is a person on skis that is jumping in the air,0.7614517,0.82609665
+28809,there are a bunch of bananas that are sitting on a table,0.74996054,0.8398684
+431568,there is a pizza on a plate on a table with a red and white checkered tablecloth,0.6809762,0.77855635
+28449,there are a lot of elephants that are walking down the road,0.747831,0.8112712
+72795,there is a baseball game in progress with the batter up to plate,0.7419714,0.8183684
+285349,brightly colored origami paper cranes in a heart shaped glass container,0.93496114,0.9117995
+471789,there is a kite flying in the sky over a grassy area,0.81939864,0.84446144
+151938,several people sitting at a table with umbrellas in the rain,0.77444196,0.7857285
+480944,there is a traffic light on the corner of a street,0.69228405,0.79645926
+183049,there are many books on the shelves in the room,0.7666421,0.843917
+355817,there is a yellow and red bus parked on the side of the road,0.7751128,0.8239829
+558114,basketball players walking on the court during a game in front of a crowd,0.722554,0.81576884
+351362,"there is a bathroom with a bathtub, toilet, sink, and shower curtain",0.809971,0.8745484
+287714,"there is a bathroom with a bathtub, sink, mirror, and toiletries",0.7846422,0.8600487
+5503,there is a person standing next to a toilet in a bathroom,0.6996233,0.81104237
+548246,several people standing on a tennis court with tennis rackets in their hands,0.73356503,0.8020843
+520707,there are many people standing in line at the airport waiting for their luggage,0.7344711,0.82084906
+165039,there is a bus that is driving down the street in the city,0.72800785,0.8231417
+307658,there is a brown bear that is looking at the camera,0.831233,0.86513305
+335954,there are two cups filled with fruit and nuts on a counter,0.62746084,0.73886204
+312421,there is a black suitcase with stickers on it sitting on a table,0.81574076,0.86666435
+34205,"there is a plate of chicken, mushrooms, and broccoli on a table",0.7889641,0.82289374
+528314,there is a skier that is skiing down the hill in front of a crowd,0.86939776,0.8858174
+150224,there are many people sitting on the beach under an umbrella,0.8058065,0.87369543
+63552,there is a cat that is looking at its reflection in a mirror,0.803619,0.84657913
+186296,there is a cat that is laying on the floor next to a shoe,0.7285556,0.7728358
+49060,there is a black and white photo of a train pulling into a train station,0.7513057,0.797446
+96001,there is a green umbrella sitting on top of a table next to other items,0.7319038,0.8048815
+325306,there are two zebras standing next to each other in a fenced in area,0.76674867,0.7697168
+489611,there is a young boy that is playing a video game,0.8138014,0.85013384
+190007,there is a man riding a wave on a surfboard in the ocean,0.72419196,0.82789516
+204186,there are two people on four wheelers doing a trick in the grass,0.8789762,0.8644736
+153527,there is a pile of wood sitting on the side of the road,0.69780374,0.7634638
+482719,there is a glass bowl filled with bananas and plums on the table,0.76110494,0.8380503
+51314,there is a man riding a surfboard on a wave in the ocean,0.7227776,0.83362645
+19924,black and white photo of a woman smoking a cigarette and wearing a hat,0.7875351,0.8235737
+191580,there is a plate of food with broccoli and chicken on it,0.75366545,0.8099585
+256195,there is a red and yellow train on the tracks at a train station,0.73415685,0.8019067
+85329,there is a 3d image of a woman with piercings on her face,0.73239416,0.8084228
+529148,there are two boys sitting in front of their laptops playing a video game,0.8092058,0.83412755
+491216,there is a cat that is standing in the kitchen looking out the window,0.8643936,0.8753425
+512648,there is a cow that is standing under a tree in the grass,0.80787957,0.86464024
+302990,there is a man riding a surfboard on a wave in the ocean,0.7193628,0.8300858
+500464,"there is a bathroom with a sink, toilet, and bathtub in it",0.7984787,0.8519413
+101884,black and white photograph of a building with a clock on the side of it,0.819827,0.8219382
+97988,there is a man standing under a run for rights banner in a park,0.83234143,0.847083
+128699,there is a man that is jumping in the air on a skateboard,0.78079313,0.8576447
+416534,"there is a living room with a couch, chair, table, and television",0.67256397,0.7638544
+44279,there are two men in the kitchen preparing food in the kitchen,0.77053654,0.8501578
+390826,there is a man petting a panda bear in the grass,0.8185208,0.8307378
+8532,there is a man wearing a blue shirt and a red tie,0.6515689,0.78464913
+84492,there is a skateboarder doing a trick on a rail in the city,0.7719141,0.83190334
+441442,there is a woman that is riding a horse in the grass,0.66200924,0.74702036
+97679,there are two cars parked next to each other in a parking lot,0.7309694,0.8166517
+163746,there are a lot of people that are walking in the water at the beach,0.617551,0.7468515
+123480,there is a man that is brushing his teeth in the mirror,0.71745825,0.81508434
+389933,there is a dog that is sitting on a couch looking at the camera,0.67709386,0.7743951
+546717,there is a woman sitting on a couch with a laptop on her lap,0.8221918,0.885832
+243626,"there is a plate of food that includes meat, green beans, and a fork",0.74567187,0.81997687
+502347,there is a plane that is flying over a body of water,0.78418684,0.8292453
+235836,there is a young boy that is playing with a bat in the yard,0.7847106,0.83785105
+170613,there are two women in wetsuits carrying surfboards into the ocean,0.7959436,0.8388865
+177714,"there is a plate of food that includes chicken, potatoes, carrots, and broccoli",0.7581924,0.80824965
+260261,there is a man standing next to a truck with a cart of coconuts on the back of it,0.80723953,0.8255112
+3934,they are playing a video game in the living room together,0.5960364,0.68175095
+434297,"there is a plate of food with meat, vegetables, and bread on it",0.75460684,0.8236998
+53909,there is a person holding a cell phone with a picture on the screen,0.717482,0.81667316
+146498,there are two green street signs on a pole on the side of the road,0.7492551,0.776294
+570736,there is a white toilet sitting next to a bath tub in a bathroom,0.7469075,0.8203596
+7386,there is a motorcycle that is parked in front of a garage,0.7603605,0.84592295
+414385,there is a man riding a skateboard on the side of the road,0.809636,0.8453526
+398905,there is a man that is playing a keyboard in front of a microphone,0.79008746,0.8301149
+375430,there is a stack of pancakes sitting on a plate on a table,0.7501595,0.8422656
+507975,there are two jockeys riding horses on a track with a car in the background,0.74627817,0.7938091
+221017,there is a rooster that is walking on the grass by the beach,1.0042298,0.97494847
+325483,there are two men playing a video game together in the living room,0.76978,0.82500595
+295231,there are many sheep that are standing in the grass together,0.71053517,0.8089651
+127624,there is a train that is going down the tracks in the city,0.7055661,0.77564806
+341921,there is a young boy sitting on a park bench reading a book,0.79381,0.8638005
+500716,there is a man that has a pair of scissors in his hand,0.5575419,0.6770309
+388215,there is a man that is playing tennis on the court,0.75564,0.84478146
+445248,there are three elephants that are standing together in the dirt,0.7502271,0.80254173
+184978,there is a snowboarder that is going down a hill in the snow,0.6645857,0.78752875
+6471,there is a baseball player that is holding a bat in the dirt,0.7277535,0.8010716
+26926,there is a red fire hydrant with a smiley face painted on it,0.94767225,0.9473129
+567011,there is a man riding a wave on a surfboard in the ocean,0.6719078,0.7939758
+206135,several cows standing in front of a church with a steeple in the background,1.0235362,0.95834297
+3255,there are people skiing down a snowy mountain with a blue sky in the background,0.7988275,0.814703
+533958,there is a plate of food with a fork and a fork on it,0.6379649,0.70081294
+32285,there is a bathroom with a toilet and a shower in it,0.74486387,0.8224047
+326627,there is a rainbow in the sky over a city street,0.8263378,0.8789784
+538458,there is a man that is jumping in the air with a skateboard,0.6906292,0.7625983
+358195,there is a young girl riding a skateboard down the street,0.82166165,0.8775872
+229948,black and white photograph of a couple of horses pulling a wagon,0.8281186,0.80966735
+523957,they are skateboarding on the road in front of a group of people,0.73826206,0.79186815
+50149,there are many bunches of bananas hanging from the ceiling of a store,0.9111,0.898588
+396568,there is a train that is going down the tracks in the country,0.6639114,0.7627431
+425925,there is a clock tower in the middle of a city street,0.8235537,0.880884
+311950,there is a hot dog with mustard and ketchup on it,0.8160063,0.8856067
+474854,there is a man sitting at a table with a banana in his hand,0.7419359,0.83115077
+138639,pedestrians and bicyclists on a city street with tall buildings in the background,0.8073216,0.84688634
+203488,there is a parking meter next to a tree with a sign on it,0.92669547,0.92294425
+193674,there is a woman that is standing on a surfboard in the water with a dog,0.7231723,0.81566155
+528524,there are two sheep that are walking down a path in the woods,0.64840466,0.75064415
+90956,there is a man that is skiing down a hill with a red flag,0.8114442,0.85059017
+456292,there is a black and white picture of a cat on the wall,0.69187415,0.7761677
+127476,there is a pizza that is sitting on a pan on a table,0.7448871,0.82146037
+11699,there are two women that are standing next to each other with their luggage,0.7860714,0.85494757
+546826,there is a red pair of scissors and a green pair of markers,0.9009321,0.90107995
+351559,there is a traffic light that is green in front of a building,0.6227308,0.7045861
+498857,there is a giraffe that is standing in a fenced in area,0.84376305,0.90183675
+366225,there is a computer monitor sitting on a desk with a keyboard and mouse,0.78927994,0.8580382
+81988,there are a lot of people on the beach with their surfboards,0.72734624,0.7726279
+114770,there is a military vehicle and a jeep on display in a museum,0.8359948,0.8560709
+335427,there is a bowl of soup with broccoli and a spoon on the side,0.80631506,0.8706324
+87476,there is a man teaching a young boy how to ride a skateboard,0.7162641,0.82681835
+133819,there is a blue bus that is driving down the street,0.74185795,0.8338883
+323751,there is a train that is going down the tracks in the day,0.6521361,0.7770699
+56288,there is a sandwich on a paper plate with pickles and a pickle on the side,0.7908133,0.8308542
+223959,there is a man holding a tennis racket on a tennis court,0.76434267,0.85000616
+87742,there is a vase with feathers on a table in front of a window,0.82888484,0.8747974
+561335,there are two canoes that are sitting on the ground in the woods,0.876444,0.8762901
+84031,there is a baseball player that has just hit the ball,0.6862689,0.75226164
+528862,there are many giraffes that are standing in a field together,0.7785082,0.81586885
+550349,there is a bus that is parked on the side of the street,0.72473824,0.81332177
+273493,there are two men playing tennis on a tennis court,0.8349404,0.90913945
+267933,there are a lot of horses that are walking by the water,0.69890785,0.7832274
+138115,there is a man that is holding an orange in his hand,0.78375983,0.824138
+134689,there is a giraffe that is standing alone in the wild,0.8428797,0.8965409
+49759,there are a lot of people playing volleyball in a gym,0.78403956,0.84419066
+109118,this is a black and white photo of three baseball players posing for a picture,0.86968195,0.8476907
+49810,there is a cat sitting on a wooden deck looking at its reflection in the mirror,0.7900125,0.82825285
+416269,there is a train that is pulling into the station at night,0.81841874,0.8766288
+232348,there is a silver toaster sitting on a counter in a kitchen,0.8548522,0.8559975
+476770,there are two baseball players that are playing baseball on the field,0.6826894,0.7745439
+384949,there is a clock tower that is on the side of a bridge,0.7703252,0.8380845
+476119,there is a man riding a skateboard down the street,0.7552625,0.8290986
+426372,there is a white truck with a red car on the back of it,0.636711,0.77007437
+320554,there is a black cat that is sitting on the ground next to a bench,0.7952101,0.84477746
+45596,there is a view of a courtyard from a window of a building,0.7988579,0.8264465
+194875,there are many people sitting at a table outside of a restaurant,0.67889506,0.74974465
+137106,there is a small child that is laying in bed with her hand on the pillow,0.8003846,0.83913743
+38678,smiling woman holding a plate with a bagel on it in front of a window,0.83963716,0.7855884
+283785,there is a man dressed as a banana standing in front of a crowd of children,0.9288888,0.83816844
+292330,there is a dog that is sniffing a baseball bat on the field,0.8834935,0.91896945
+41872,there is a bedroom with a bed and a fireplace in it,0.7732934,0.8419374
+291490,there is a cat that is laying down on a bed,0.7174763,0.8176299
+9769,there is a red truck that is driving down the road in the snow,0.82061434,0.8588168
+47769,"there is a living room with a couch, chair, table and television in it",0.6513342,0.7687704
+309467,there are two skiers standing on a snowy hill with their skis on,0.8261439,0.8711426
+39914,there is a woman and a child flying a kite in a field,0.9178716,0.9256259
+89078,there is a woman riding a snowboard down a snow covered slope,0.82244873,0.8784398
+1675,there is a black and white cat laying on top of a laptop computer,0.8742393,0.88498056

@@ -1,0 +1,501 @@
+image_id,caption,clipscore,refclipscore
+504711,a piece of chocolate cake on a plate with a fork,0.81580853,0.8940637
+475678,a bunch of suitcases sitting on the floor,0.83747935,0.83590806
+580418,a group of cows walking down the street,0.7756077,0.8519566
+190841,a man doing a trick on a skateboard,0.6949612,0.79225516
+202445,a cat laying on top of a bed,0.75147676,0.8266536
+423104,a man in a field playing with a frc,0.61573213,0.68765575
+512776,a baseball player holding a bat on a baseball field,0.7296221,0.7628376
+422886,a man eating a hot dog on a bun,0.84676635,0.8942192
+352760,a skier in the air,0.9195231,0.9435709
+407868,a man flying a kite in a park,0.90173113,0.9292119
+528578,a view of the big ben and the houses of parliament on the river thames,0.76180625,0.82481134
+222317,a dog laying on a couch in a living room,0.7649476,0.8639306
+107087,a black cat sitting in the passenger seat of a car,0.9067037,0.92978656
+133244,tennis court with white lines,0.6002264,0.6976121
+311883,a train on the tracks,0.7371224,0.82928956
+226883,a horse standing in a yard next to a building,0.8087431,0.8391017
+98633,a white plate topped with a piece of cake,0.70864344,0.81271195
+279714,a parking meter with graffiti written on it,0.7423134,0.735663
+154358,a living room filled with furniture and a rug on the floor,0.73266876,0.81030047
+109798,three donuts on a plate,0.77829087,0.7976082
+16502,a sheep standing on top of a large rock,0.8912506,0.93893313
+474039,a baby laying next to a teddy bear,0.7766691,0.8010025
+442161,a group of people,0.5999198,0.67285866
+110721,the plane is white,0.6686981,0.7716246
+99039,a woman sitting at a table with two plates of pizza and a glass of wine,0.79327035,0.7929601
+572303,a train car sitting on a train track,0.79319423,0.84765315
+31749,the clock is white,0.6512561,0.69569767
+283070,oranges on a wooden table,0.7589884,0.8334844
+297595,a wave in the ocean,0.5395145,0.6485268
+94185,a teddy bear holding a sign in front of a store,0.7569914,0.8004522
+553664,a laptop computer sitting on top of a wooden table,0.6141942,0.65668726
+139260,a banana split in a plastic container,0.9292045,0.92203027
+169356,a man doing a trick on a skateboard,0.7274889,0.8192611
+237864,the elephant is walking,0.788232,0.8370182
+84650,a cat laying on top of a piece of luggage,0.8482713,0.89413244
+331569,a glass of strawberry milk and a strawberry on a plate,0.811665,0.84379894
+166509,a car driving down a road in the woods,0.80573,0.8396502
+577976,the sky is cloudy,0.47347993,0.56780815
+577932,a couple of people walking down a street,0.75611794,0.82203764
+311789,a cat laying on a desk next to a laptop,0.7644475,0.8321812
+62025,"a bathroom with a sink, toilet, and mirror",0.76061857,0.84831065
+570471,a man in a white shirt,0.62591743,0.663523
+443426,a man sitting in a chair in front of a whiteboard,0.67390096,0.7075047
+427655,the horse is brown and white,0.6722833,0.71398455
+476215,a black and white photo,0.6390896,0.6479484
+217060,a plane flying in the sky with a smoke trail coming out of it,0.7100024,0.7939178
+85823,two zebras eating grass,0.8665211,0.89837015
+478393,a cat sleeping on a bed next to a teddy bear,0.81901205,0.88095915
+213605,a bus is driving down the street in front of a building,0.7398238,0.82299525
+173033,a black bear standing on top of a table,0.72897315,0.73115623
+446207,a camera and a cell phone on a table,0.71870977,0.817823
+193348,a baby brushing his teeth in a bathtub,0.83127856,0.85593605
+23230,a group of ducks swimming in a lake,0.7158834,0.7974068
+557501,a bathroom with a sink and a mirror,0.7224555,0.79178023
+42178,a row of power poles,0.6349814,0.70973927
+173302,a man sitting at a table in a restaurant,0.6601839,0.72708094
+475484,a yellow parking meter,0.79232407,0.87272495
+384616,a red fire hydrant sitting in the middle of a field,0.937567,0.9099884
+308799,a view of a kitchen from the doorway,0.65384656,0.7461968
+272416,a white toilet sitting on a tiled floor,0.8139982,0.83392006
+116362,a bowl of food on a wooden table,0.68816614,0.8018253
+261712,two gis in a zoo,0.7892526,0.75687414
+373382,a man playing tennis on a tennis court,0.71238744,0.8027858
+356428,a bunch of bananas,0.60785013,0.6586679
+491497,a living room with a television and a chair,0.8143126,0.84932506
+22969,two gis in a zoo,0.74138755,0.7405954
+356427,a man standing next to a pile of luggage at a train station,0.9057614,0.94053715
+169076,a dog watching a tv show on a flat screen,0.80909204,0.85188854
+375763,a group of sheep standing in a field,0.7244614,0.80843776
+386210,a bunch of oranges and green grass in a glass container,0.81970185,0.77098954
+392228,a clock on the side of a building,0.8102616,0.8630093
+2592,a knife and a mug on a table,0.8745134,0.88673115
+140658,a stone building with a clock on top of it,0.72498703,0.80940634
+142472,a city street with shops and cars parked on the side of the road,0.74306893,0.81651896
+166426,a plate of food on a wooden table,0.7742913,0.82002664
+242411,a clock tower in the middle of a city,0.7566533,0.819923
+569565,the truck is yellow,0.71150494,0.7591782
+147518,"a bathroom with a toilet, sink, and mirror",0.79096764,0.84578735
+405970,a living room filled with furniture and a large window,0.70922506,0.7903706
+5001,a group of people,0.5679038,0.6462975
+185950,a boy doing a trick on a skateboard,0.801792,0.8539087
+177539,a man carrying a surfboard on the beach,0.7032582,0.80344534
+439180,a group of people riding horses in a field,0.7124009,0.8221403
+327890,a bench in a park,0.7302921,0.8184749
+551350,a bench under a tree in a park,0.7733723,0.81536686
+20571,a body of water,0.5751331,0.67272574
+167240,a vase on a table with a map in the background,0.84482706,0.88456273
+288430,a group of people flying kites on a beach,0.93585503,0.9398971
+338532,two gis in a zoo,0.6939833,0.70804673
+162732,a group of young men standing on a soccer field,0.617007,0.7438294
+554595,a man laying on the beach with a surfboard,0.79140335,0.87816805
+106281,a train on the tracks,0.7202219,0.8111033
+82812,a group of people standing next to a train,0.6273203,0.7445857
+123633,a woman sitting at a table with two children,0.7878499,0.8683992
+15272,a traffic light on a pole in front of a tree,0.6845236,0.76172084
+279145,the bench is made of wood,0.7169676,0.71670413
+266768,a group of people sitting around a picnic table,0.8142353,0.8937287
+157767,a group of people standing around a table with food on it,0.6012797,0.70850176
+170191,a woman standing in a hotel room next to a bed,0.844339,0.7422217
+135410,a parking meter on the side of the road,0.70557153,0.80272233
+236721,a tray with food on it,0.7735969,0.83911115
+207844,a group of people on the beach,0.71371305,0.7821399
+133343,a man in a suit and tie with a pair of sunglasses on his head,0.7462506,0.8213974
+502599,a couple of planes hanging from the ceiling,0.74461514,0.82432145
+201148,a train on the tracks,0.7673395,0.84165394
+487583,"a bathroom with a sink, toilet, and toilet paper on the floor",0.72264004,0.79685813
+420472,the gis are brown and white,0.54917127,0.5869784
+31817,a man sitting on a motorcycle,0.77961934,0.8374971
+131444,a man wearing a hat,0.79563487,0.85504097
+438907,a boy doing a trick on a skateboard,0.71745133,0.82145244
+348216,a row of old toilets in a run down building,0.8825564,0.876427
+568439,two double decker buses,0.74678147,0.826956
+165518,a person riding a motorcycle on a foggy road,0.97586596,0.9871873
+465549,two people playing a video game in a living room,0.60019934,0.72911286
+471756,a boy on a surfboard,0.8615503,0.9082777
+448256,two men standing next to a car,0.5354105,0.66558784
+203294,a purple and white bus,0.87007594,0.7987617
+47801,a man eating a piece of cake on a plate,0.73994267,0.82296777
+165351,a white plate topped with pancakes and bananas,0.77849734,0.8072349
+18575,a tray with a sandwich and french fries on it,0.7828028,0.8059146
+115885,the cat is looking at the laptop,0.8579791,0.89618415
+480936,a woman sitting in a chair with a plate of food,0.8004591,0.8747378
+202339,a man wearing a suit,0.6984402,0.70975095
+581062,a man riding a skateboard down the side of a ramp,0.6520897,0.74572545
+540928,a black and white cat standing next to a white chair,0.77507883,0.7479003
+133418,a man holding a tennis racket on a tennis court,0.6883728,0.8076339
+269314,a banana tree with a bunch of bananas on it,0.7745944,0.79173946
+205401,a small plane sitting on top of a body of water,0.7985204,0.8426687
+190140,the boat is white,0.60712504,0.6857802
+2532,a person on skis on a snowy slope,0.7863437,0.86579823
+91406,a group of people standing around a table with pizza boxes on it,0.744508,0.8354037
+360564,"a bathroom with a toilet, sink, and shower stall",0.8141004,0.8606096
+458410,a living room with a couch and a table,0.73915595,0.8293166
+287959,a close up of a half eaten sandwich,0.70421034,0.7923177
+255165,a desk with two computers and a laptop,0.76465636,0.8541955
+206994,the train is red and yellow,0.8611845,0.9061521
+12062,the sheep is white,0.76465017,0.79099584
+49761,the zebras are black and white,0.80969745,0.81920284
+32081,a woman playing tennis on a tennis court,0.7709582,0.867104
+475387,a train on the tracks,0.63752234,0.7650021
+148719,the truck is orange,0.6973218,0.7260402
+364322,a herd of sheep,0.8370182,0.87394005
+239274,a boat in the water,0.67858815,0.7555406
+410496,a man playing tennis on a tennis court,0.73531735,0.8242415
+550322,a desk with a bunch of scissors and a book,0.731598,0.7926798
+7278,a man riding a wave on top of a surfboard,0.6557881,0.7821914
+319721,a brown and white horse,0.6346129,0.6952127
+464824,the man is wearing a striped shirt,0.57548887,0.61472285
+568290,a red brick sidewalk,0.6476051,0.6656827
+400922,a street sign on the side of a building,0.7443643,0.8076105
+195754,a living room filled with furniture and a flat screen tv,0.78586066,0.8699085
+93353,a person holding a piece of food in their hand,0.71353424,0.75011486
+143931,the bus is blue,0.61715555,0.71459424
+370478,a bedroom with a bed and a laptop on the floor,0.8101699,0.8569566
+249219,a red and white double decker bus driving down a street,0.74871325,0.8280339
+323202,a white toilet with two shells on the seat,0.88849276,0.89439785
+294162,a laptop and a mouse on a couch,0.7331542,0.79581106
+503855,a group of umbrellas,0.80073726,0.8227157
+410735,a col of pictures of a bowl of stew and a bowl of stew,0.6752598,0.7407858
+369442,a group of people walking down a dirt road,0.709133,0.7533224
+256518,a plate of food on a table with a cup of coffee,0.7823211,0.84414566
+134886,the sky is cloudy,0.52668583,0.6128385
+8690,two young girls petting a goat,0.8256382,0.88759845
+122672,a man riding a wave on top of a surfboard,0.7951386,0.87410235
+500613,a fire truck parked in a parking lot,0.759629,0.8551089
+516601,a group of people skiing down a snowy mountain,0.75068057,0.8376019
+482436,a man sitting at a table in front of a store,0.6972856,0.7589076
+509719,a bird standing on the ground,0.78323376,0.8755262
+300842,the skateboard is red and blue,0.7558477,0.82215637
+396518,a man in a boat,0.72829485,0.8191961
+183716,two little girls sitting on a bench,0.694868,0.7889794
+524456,a person sitting at a desk with a laptop and a mouse,0.7214869,0.79724014
+127182,"a kitchen with a stove, sink, dishwasher and dishwasher",0.73697,0.8283348
+75612,a group of people standing in a room playing a video game,0.7808889,0.827346
+460494,a plate of food on a table with a cup of coffee,0.7235253,0.80369854
+474452,a no parking sign on the side of the road,0.75454104,0.819795
+311392,the cow is black and white,0.6948835,0.73670954
+376284,a fire hydrant on the side of the road,0.769663,0.82377416
+25986,a table with a bunch of food on it,0.6644982,0.7770866
+479953,a woman kicking a soccer ball on a field,0.8285873,0.89034843
+287347,a woman cutting a pizza on a kitchen counter,0.7417619,0.8039177
+142620,a man sitting on a bench,0.5529278,0.6973947
+366711,a blue and white umbrella,0.5622666,0.5533474
+178618,an elephant standing in the middle of a dirt field,0.8671932,0.92359054
+160772,a boat in the ocean with a lighthouse in the background,0.77893704,0.8668026
+53994,a parking meter on the side of the road,0.81061333,0.83689153
+445675,a gife standing next to a body of water,0.73162305,0.7080124
+554328,three baseball players are talking to each other players,0.7993451,0.857837
+64495,a parking meter sitting on the side of a building,0.73272455,0.8292293
+105335,a person holding a bowl of food in their hands,0.7020893,0.7996324
+562207,the elephant is wet,0.76284516,0.78196573
+357501,a pair of scissors,0.6556347,0.7490472
+318138,a woman playing a video game with a wii controller,0.8458502,0.8801067
+201025,a couple of elephants walking through a forest,0.8265805,0.8712302
+272364,two gis eating from a bird feeder,0.63898236,0.63396764
+494863,a train on the tracks,0.71986943,0.82230914
+146831,a boy on a skateboard,0.7525325,0.83648914
+496409,a group of people skiing down a snow covered hill,0.6976807,0.77641326
+125257,a person on a snowboard in the snow,0.6667203,0.78383785
+170893,a dog is looking at a toilet in a bathroom,0.8714932,0.89016753
+82688,a man and a woman playing a video game,0.666475,0.76837295
+289415,pizzas on white plates,0.76644033,0.8323877
+488270,the sky is blue,0.6008644,0.6561759
+361238,a woman sitting at a table with a large pizza,0.78962326,0.8413162
+3845,a plate of food on a table with a glass of water,0.70561075,0.80864066
+1503,a white computer desk,0.9068066,0.90428036
+182805,a woman sitting on a blanket with a dog under an umbrella,0.7293815,0.80598944
+109313,a man standing in a living room holding a wii game controller,0.8081595,0.87700534
+189828,a plane flying over a tree in the sky,0.77370405,0.8548919
+569825,a baseball player standing on a baseball field,0.7268297,0.81910706
+4134,two men shaking hands,0.69955814,0.81613517
+251537,a carrot and a carrot on a cutting board,0.7204005,0.7898025
+344816,a train on the tracks,0.6894566,0.7860248
+106235,a living room with couches and a coffee table,0.831663,0.86638623
+104455,the zebra is black and white,0.78533864,0.79260856
+507235,a bowl of food sitting on top of a table,0.7025342,0.80475795
+39956,a messy bedroom with a messy bed and messy furniture,0.74681294,0.8248633
+255749,a bus on the road,0.7329721,0.8165754
+342397,a person on a snowboard going down a hill,0.80327725,0.8448882
+100723,a group of people walking down the street,0.63560104,0.74555445
+36844,a living room filled with furniture and a fan,0.8125135,0.856074
+460147,cars on the road,0.715748,0.8004146
+458255,the headboard of the bed,0.6290987,0.629982
+130613,a plate with some fish and vegetables on it,0.7195925,0.80595374
+471450,two bears in a field,0.77631485,0.815188
+553669,two people sitting on a bench in a park,0.7803363,0.8199125
+174482,a bike parked on the side of the road,0.7309855,0.8163014
+95786,three clay pots on a piece of paper,0.74279016,0.79616964
+188439,the truck is white,0.61077964,0.7193739
+531771,two ovens side by side,0.8157861,0.83939767
+125211,the zebra is black and white,0.81733954,0.8485977
+405972,a baby elephant standing next to an adult elephant,0.7242039,0.80597216
+407943,a person holding an umbrella in the dark,0.74887145,0.79417175
+505942,a black and white photo of a man standing next to a street sign,0.78854847,0.808529
+548780,two women sitting on a bench,0.7982289,0.8737646
+131938,a cat wearing a tie,0.8155327,0.884588
+396903,a red plane on the runway,0.8107916,0.8556567
+384666,a group of people skiing down a snow covered mountain,0.7913354,0.8453481
+16958,a living room with a fireplace and a chair,0.81629086,0.88985944
+409630,a keyboard and a mouse on a desk,0.875096,0.9076685
+84270,a group of people walking through a shopping mall,0.67404103,0.7526627
+230983,a man doing a trick on a skateboard,0.79211056,0.86657715
+565597,a slice of pizza on a plate,0.81269205,0.8625179
+413247,a laptop computer on a desk,0.65742457,0.76352495
+486573,a vase of flowers sitting on a window sie,0.7929112,0.8434499
+530836,a vintage kitchen with white cabinets and white appliances,0.8409542,0.8788985
+579655,a woman sitting at a table talking on a cell,0.61809784,0.7060295
+579893,a stop sign on a pole,0.65347254,0.75748163
+455555,a young boy riding a skateboard down a sidewalk,0.72970206,0.808547
+402433,a pizza on a pan,0.75206846,0.83457816
+242946,a group of women sitting at a table eating food,0.7292937,0.8337534
+350023,a view of a city street from a bridge,0.7860588,0.82033336
+429530,the vases are white,0.82307965,0.84500587
+199310,a man holding a tennis racket,0.7878378,0.8527379
+473406,a little girl sitting on a counter in a kitchen,0.74493515,0.81764174
+571008,a stop sign and a stop sign on a street corner,0.80866086,0.87105143
+551304,a toilet that is sitting on a table,0.74001086,0.78139085
+349480,teddy bears in a display,0.7958155,0.8518276
+323799,a group of people posing for a picture,0.68486637,0.77453876
+261116,a table with a cake and plates of food on it,0.8066355,0.86809
+428454,a man flying a kite in the snow,0.91404605,0.91943496
+275727,a train on the tracks,0.64637494,0.7560896
+226058,a couple of teddy bears sitting on a couch,0.8305463,0.88908345
+115898,a man on a surfboard,0.79708064,0.8722411
+549055,a man riding a wave on a surfboard,0.7301268,0.8385274
+495146,a group of people standing in the water next to a train,0.67263305,0.7490945
+397354,a group of people standing around a kitchen,0.9230638,0.95600677
+85576,a bathroom with a toilet and a roll of toilet paper,0.77990043,0.84562737
+171382,a man doing a trick on a skateboard,0.76271653,0.84768784
+570834,a row of bikes,0.68788344,0.7484203
+183127,a man riding a wave on top of a surfboard,0.69780284,0.8076547
+475365,a blue and white train sitting on the tracks,0.7351479,0.8123247
+5992,a brick wall behind the sheep,0.7197683,0.8088709
+98287,a black and white photo of a baseball game,0.80451494,0.7872585
+350003,a fire truck is parked on the side of the road,0.7226715,0.80212504
+219271,a black and white photo,0.6752647,0.7036488
+553776,a person riding a yellow motorcycle on a road,0.7847423,0.85814375
+574297,a person riding a horse on a dirt road,0.7355989,0.8392773
+224051,a bike leaning against a wall on the side of a road,0.8164624,0.839937
+329455,two people sitting at a table with a large pizza,0.79969704,0.84904647
+425906,a snowboarder doing a trick in the air,0.75093937,0.8403153
+33114,mountains in the background,0.596225,0.6809318
+229858,a baby moose standing next to a mother moose,0.8543031,0.8396519
+449661,a hospital room filled with lots of medical equipment,0.88256305,0.9008918
+245026,a woman sitting at a table with a cake in front of her,0.71500665,0.783919
+198960,a group of sheep standing next to a wooden fence,0.7309215,0.7781984
+185890,two women playing a video game,0.66422254,0.76727366
+89271,a cat with a hat on it ' s head,0.7567585,0.81286377
+421834,a red bird sitting on a green bird feeder,0.8460068,0.86074835
+238013,a man playing tennis,0.7428367,0.8398885
+491130,a person on a snowboard doing a trick,0.7610613,0.8466543
+10092,a bed in a room with a canopy over it,0.7542801,0.81079227
+242724,two horses in the water,0.7250727,0.7984084
+444879,a train on the tracks,0.7252365,0.8322157
+200839,a bus parked on the side of the road,0.7578588,0.81780297
+308545,a young boy riding a white horse in a field,0.700667,0.77585983
+259625,an elephant in a zoo,0.7919239,0.8122061
+318080,two bears in the water,0.8020979,0.8594043
+493442,a woman skiing down a snowy slope,0.84935635,0.910368
+94326,a statue of a man sitting on a bench,0.7380551,0.8123617
+478862,a plane on the ground,0.6336504,0.7372858
+136355,a kitchen with a table and chairs and a refrigerator,0.6925893,0.724221
+451144,two people standing on a snowy mountain,0.7629308,0.82346195
+361506,a man riding a skateboard down the side of a road,0.8068991,0.85287267
+548524,a clear blue sky,0.5999424,0.6469605
+512403,a vase with a flower on top of a shelf,0.71885574,0.77144486
+565045,a little girl standing in a bathroom next to a shower,0.8035215,0.8294203
+423798,the sky is dark,0.5841091,0.66096365
+7816,a person riding a motorcycle down a road,0.77320606,0.85683835
+173383,the cake is white and blue,0.7744313,0.8173559
+248284,two people walking in the snow,0.79144746,0.85369587
+407524,a plate of food,0.6323832,0.7007269
+482917,a black and white dog,0.6166727,0.67566276
+162092,a group of people standing around a table with a cake on it,0.6242954,0.68491155
+272136,the plane is in a museum,0.7069665,0.7770329
+359677,the sky is clear,0.5107688,0.6159239
+322724,a person on skis on a snowy slope,0.81528974,0.86248815
+373353,people crossing the street,0.6887357,0.80755085
+230450,a parking meter sitting on the side of a road,0.670123,0.7544267
+90891,a bunch of bananas,0.55735236,0.6866597
+300659,the planes are in the air,0.7089121,0.780655
+433134,a black and white cat sitting in the grass,0.7829079,0.86199
+514508,a pink bus,0.6771269,0.6674735
+274219,a black and white photo of a man with a mustache,0.71634805,0.7891425
+67406,a clear blue sky,0.62725306,0.58581907
+559348,a baseball game is being played in a stadium,0.7730856,0.8345093
+212895,a gife standing in a field with a cloudy sky in the background,0.7421252,0.7313552
+281032,a woman cooking food in a kitchen,0.6079171,0.73810166
+395633,a boat in the water,0.68484473,0.80790144
+85772,a young boy playing tennis on a tennis court,0.75821465,0.8378489
+234807,a group of horses standing on top of a grass covered field,0.6340152,0.75368714
+431545,a baseball player running to first base,0.76570773,0.8446513
+80022,a man holding a tennis racket on a tennis court,0.78167784,0.8684446
+462629,a bunch of refrigerators sitting outside of a building,0.823546,0.8509878
+515577,a person skiing down a snowy hill,0.7158457,0.80738425
+98392,a double decker bus driving down a street next to a clock tower,0.86645395,0.9079779
+374052,a man sitting on a park bench surrounded by pigeons,0.92429805,0.9575988
+369757,a display of pizzas,0.80448395,0.8449316
+420916,two people sitting on a bench,0.6974894,0.75217575
+554579,a group of people standing around a dog,0.7246499,0.8297528
+8211,a man sitting on a bench,0.6966438,0.7550018
+9590,a group of people sitting around a table,0.7389833,0.8317371
+55002,this is a toilet,0.7567738,0.7822656
+44652,a plane flying in the sky,0.7050237,0.8188517
+77460,a large field of people flying kites in the sky,0.8409697,0.8902264
+446117,the bench is made of wood,0.64913344,0.69439787
+44068,a teddy bear sitting on a chair in a room,0.89392614,0.93900406
+129812,a person jumping in the air on skis,0.78473043,0.8495015
+28809,a bunch of bananas,0.7445432,0.8177803
+431568,a pizza on a plate,0.6950964,0.7949758
+28449,a herd of elephants walking down a dirt road,0.740955,0.8308525
+72795,a crowd of people watching a baseball game,0.7475198,0.84115213
+285349,a heart shaped vase filled with origaal origaal origaal origaal origaal origaal origaal origaal,0.6423147,0.6831774
+471789,a group of people flying a kite in a field,0.805508,0.8475867
+151938,a group of people sitting at a table with umbrellas,0.7414949,0.78847194
+480944,a traffic light on a street corner with a stop sign,0.7408291,0.8275481
+183049,a book shelf filled with books on a blue wall,0.7761434,0.8473205
+355817,a red and yellow bus,0.81683844,0.8162661
+558114,a group of men standing on a basketball court,0.67562234,0.7772177
+351362,"a bathroom with a toilet, sink, and a bathtub",0.7380303,0.8383315
+287714,"a bathroom with a sink, mirror, and bathtub",0.7655655,0.8492122
+5503,a person is sitting on a toilet in a bathroom,0.71668357,0.80850834
+548246,a man wearing a green shirt,0.55292195,0.57126206
+520707,a man in a red shirt is standing in an airport,0.76634735,0.7724912
+165039,a bus is driving down the street in the city,0.740549,0.8299175
+307658,the bear is looking at the camera,0.8003858,0.8685426
+335954,two cups filled with fruit and nuts on top of a granite counter,0.6006771,0.70705765
+312421,a black suitcase with stickers on it,0.7895012,0.8268877
+34205,a close up of a plate of food with mushrooms,0.79628795,0.79204196
+528314,a person skiing down a hill on a ski course,0.8169425,0.86794144
+150224,a group of people sitting on the beach under an umbrella,0.7804159,0.8455254
+63552,a cat is looking at the camera through a mirror,0.86836845,0.87689596
+186296,a cat laying on the floor next to a shoe,0.7358521,0.7852446
+49060,a black and white photo of a train on the tracks,0.75725925,0.79606247
+96001,a table with a bunch of flowers and a book on it,0.6392843,0.7066631
+325306,two zebras standing together in a zoo enclosure,0.7645947,0.75964475
+489611,a young boy playing a video game,0.8572459,0.88195837
+190007,a wave in the ocean,0.57773626,0.6836199
+204186,a man riding a quad quad quad quad quad quad quad quad quad quad quad quad quad quad quad quad quad quad quad quad quad quad quad quad,0.7019854,0.74573404
+153527,a row of houses,0.6924808,0.729359
+482719,a bunch of bananas,0.7002398,0.72119457
+51314,a man surfing in the ocean,0.7386189,0.8387536
+19924,a woman in a hat smoking a cigarette,0.7799065,0.85463816
+191580,a plate of food on a table with a fork and knife,0.65449864,0.75165987
+256195,the train is red and yellow,0.78687525,0.8256508
+85329,a picture of a woman with red hair,0.5856332,0.6492114
+529148,two laptops on the desk,0.7861123,0.8044427
+491216,a cat is walking in a kitchen area,0.8726381,0.90678823
+512648,a cow standing under a tree in a field,0.82890964,0.889105
+302990,a man on a surfboard riding a wave,0.75944054,0.86033505
+500464,"a bathroom with a toilet, sink, and mirror",0.80206305,0.8632985
+101884,a black and white photo of a building with a clock on it ' s side,0.81565624,0.84435993
+97988,a man standing under a banner in the park,0.72992295,0.76648647
+128699,a man doing a trick on a skateboard,0.81968296,0.88496655
+416534,a living room filled with furniture and a flat screen tv,0.6791207,0.77352643
+44279,a man wearing a white shirt,0.59775853,0.6424374
+390826,a man in a white shirt is petting a panda bear,0.71859884,0.76680905
+8532,a man in a blue shirt and a red tie,0.64303887,0.7822104
+84492,a skateboarder doing a trick on a rail,0.7799238,0.8506224
+441442,a person riding a horse in a field,0.72507024,0.8023368
+97679,a couple of cars parked in a parking lot,0.74307036,0.83070815
+163746,a group of people standing in the water at the beach,0.63528454,0.7544675
+123480,a man brushing his teeth in front of a mirror,0.69376373,0.8019393
+389933,a brown dog sitting on top of a couch,0.67543626,0.7720774
+546717,a young boy sitting on a couch with a laptop,0.8476447,0.88132244
+243626,a white plate with food on it,0.67222977,0.70443815
+502347,a body of water,0.57476693,0.6804767
+235836,a little boy playing with a plastic toy,0.72545975,0.7568038
+170613,two surfers in the ocean,0.7283584,0.8051035
+177714,a plate of food on a table,0.6312666,0.75331676
+260261,a man loading a truck full of fruit from the back,0.84991133,0.88306403
+3934,a woman and a child playing a video game in a living room,0.6269778,0.7218065
+434297,a white plate with food on it,0.7103144,0.820037
+53909,a person holding a cell phone with a picture of a cat on the screen,0.69324505,0.7850011
+146498,a green and white street sign,0.73851705,0.76484567
+570736,"a bathroom with a toilet, sink, and bathtub",0.7730173,0.85849506
+7386,a motorcycle parked in front of a garage,0.7803432,0.86669654
+414385,a man riding a skateboard down a road,0.77816993,0.8440807
+398905,a man with a beard playing a keyboard,0.8270986,0.8904322
+375430,a stack of pancakes,0.77325463,0.85364735
+507975,two jockeys on horses,0.76319957,0.8192913
+221017,a rooster walking on a beach next to the ocean,0.98131585,0.98703176
+325483,two men playing a video game in a living room,0.78917575,0.8385609
+295231,a herd of sheep,0.7297783,0.80835813
+127624,a train traveling down the tracks in front of a city skyline,0.81424534,0.8619839
+341921,a young boy sitting on a park bench reading a book,0.79175824,0.8685869
+500716,a close up of a man with a pair of scissors in his mouth,0.6555371,0.753177
+388215,a man playing tennis on a tennis court,0.7227557,0.82750225
+445248,two elephants in a pen,0.7658551,0.81478935
+184978,a person riding a snowboard down a snowy slope,0.6586834,0.7740111
+6471,a baseball player holding a bat on a field,0.7774383,0.85407126
+26926,a red fire hydrant sitting on the side of a street,0.9305236,0.9209244
+567011,a man riding a wave on top of a surfboard,0.6857261,0.80718464
+206135,a group of cows standing in front of a church,1.0062215,0.9382147
+3255,a group of people walking up a snow covered mountain,0.8803214,0.8966004
+533958,a white plate topped with a salad and a fried egg,0.7927264,0.8732172
+32285,a bathroom with a white toilet and yellow walls,0.8055318,0.8429535
+326627,a rainbow appears in the sky over a city street,0.80509496,0.85478514
+538458,a man doing a trick on a skateboard,0.764018,0.82200474
+358195,a little girl on a skateboard,0.87053823,0.9014167
+229948,a black and white photo of a horse pulling a wagon,0.8301258,0.8302
+523957,a man riding a skateboard down the side of a road,0.7085427,0.8008173
+50149,a bunch of bananas,0.8147093,0.83302337
+396568,a train on the tracks,0.7101716,0.79289395
+425925,a city street with a clock tower in the background,0.8341999,0.8793596
+311950,a hot dog covered in confection confection confection confection confection confection confection confection con,0.7934518,0.7972842
+474854,a man sitting on a porch eating a banana,0.76944715,0.81206065
+138639,a group of people walking down a street in a city,0.68180275,0.7655752
+203488,a parking meter next to a parking meter,0.83236945,0.82993597
+193674,a man in a wet suit is standing in the water with a surfboard,0.835023,0.8515823
+528524,two sheep are walking down a dirt path,0.6479813,0.7461856
+90956,a person skiing down a snowy slope with a red flag,0.8486508,0.8945796
+456292,a toilet with graffiti on the side of it,0.7743674,0.73530424
+127476,"a pizza with mushrooms, mushrooms, and olives on it",0.8705484,0.81087565
+11699,two women standing next to each other women,0.6457892,0.71730244
+546826,a red pair of scissors and a green pair of scissors,0.8479942,0.8617095
+351559,the building is tall,0.682904,0.7208366
+498857,the fence is made of metal,0.5435617,0.59692997
+366225,a computer on a desk with a mouse and keyboard,0.77391857,0.8327836
+81988,three people on the beach,0.6249337,0.7095172
+114770,an old military vehicle,0.74635714,0.7578515
+335427,a bowl of broccoli soup with broccoli broccoli broccoli broccoli broccoli broccoli broccoli bro,0.75365007,0.82366395
+87476,a young boy on a skateboard,0.6392092,0.7497977
+133819,the bus is blue,0.7695839,0.832767
+323751,a train on the tracks,0.6733269,0.790571
+56288,a sandwich on a paper plate with a computer in the background,0.91706216,0.8993877
+223959,a man holding a tennis racket on a tennis court,0.7706084,0.8615698
+87742,a vase of flowers on a table in front of a window,0.68028873,0.78406024
+561335,a row of old boats in the woods,0.79903513,0.8532808
+84031,a baseball game is being played in a stadium,0.72774756,0.8112192
+528862,a group of gis,0.6434164,0.6156974
+550349,a bus is stopped at a bus stop,0.77698797,0.8405806
+273493,a tennis court,0.7441741,0.80451393
+267933,a bunch of yellow flowers,0.5696798,0.594081
+138115,a man holding an orange in front of his face,0.86949813,0.9020693
+134689,a gife standing in the middle of a field,0.7197547,0.7288682
+49759,a group of people playing a game of volleyball,0.8042096,0.8338422
+109118,three baseball players posing for a photo,0.865123,0.900942
+49810,the cat is orange and white,0.7892449,0.80807364
+416269,a train on the tracks,0.72912604,0.8043243
+232348,a toaster sitting on a counter in a kitchen,0.8544507,0.8824236
+476770,a baseball game in progress,0.78321004,0.8249653
+384949,a bridge over a body of water,0.7525614,0.83399165
+476119,a man riding a skateboard down a street,0.77852964,0.8469726
+426372,the truck is white,0.5884033,0.7194898
+320554,a cat laying on the ground under a bench,0.81075,0.8546021
+45596,a view of a building through a window,0.7415123,0.7870714
+194875,a group of people sitting around a group of motorcycles,0.80952555,0.8666354
+137106,a baby ' s hand resting on a pillow,0.8131455,0.85536945
+38678,a woman sitting at a table with a plate of food,0.56590855,0.66495
+283785,a group of children sitting on the floor,0.61565125,0.67175514
+292330,a dog playing with a baseball bat on a baseball field,0.85915,0.916843
+41872,a bedroom with a fireplace and a bed,0.76697254,0.85109144
+291490,a cat laying on a blanket,0.7299931,0.81919223
+9769,a red truck driving down a snow covered street,0.8551805,0.8555231
+47769,a living room filled with furniture and a flat screen tv,0.6726587,0.7767926
+309467,two skiers on a snowy slope,0.8117913,0.8592481
+39914,a woman flying a kite,0.8908647,0.901426
+89078,a young girl on a snowboard in the snow,0.8394367,0.8881194
+1675,a black and white cat sitting on top of a computer,0.85094917,0.8597416

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Large or re-downloadable data (see "Reproduce the experiments" in README.md)
+data/images/
+data/calib_images/
+data/annotations/
+
+# Large audio set from the speech evaluation (300 clips, ~113 MB)
+demo/audio/tts_eval/
+
+# Paper and its build tool (kept private)
+paper/
+tools/
+*.pdf
+*.docx
+!diagrams/*.pdf

@@ -1,0 +1,58 @@
+{
+ "env": {
+  "python": "3.12.4",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "os": "Windows-11-10.0.26200-SP0",
+  "time": "2026-11-16 22:51:58"
+ },
+ "power": {
+  "battery_status": "2",
+  "on_ac": true,
+  "gpu": "P3, 10.93 W, [N/A], 1237 MHz"
+ },
+ "rows": [
+  {
+   "tts": "mms-vits",
+   "device": "cuda",
+   "n": 30,
+   "RTF": 0.0214,
+   "RTF_mean": 0.0211,
+   "RTF_std": 0.0015
+  },
+  {
+   "tts": "mms-vits",
+   "device": "cpu",
+   "n": 30,
+   "RTF": 0.1906,
+   "RTF_mean": 0.1878,
+   "RTF_std": 0.013
+  },
+  {
+   "tts": "speecht5",
+   "device": "cuda",
+   "n": 30,
+   "RTF": 0.1234,
+   "RTF_mean": 0.123,
+   "RTF_std": 0.0024
+  },
+  {
+   "tts": "speecht5",
+   "device": "cpu",
+   "n": 30,
+   "RTF": 0.4283,
+   "RTF_mean": 0.4409,
+   "RTF_std": 0.0516
+  },
+  {
+   "tts": "sapi5",
+   "device": "cpu",
+   "n": 30,
+   "RTF": 0.0028,
+   "RTF_mean": 0.0029,
+   "RTF_std": 0.0008
+  }
+ ]
+}

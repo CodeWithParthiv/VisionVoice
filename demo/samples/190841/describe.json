@@ -1,0 +1,24 @@
+{
+ "image_id": 190841,
+ "mode": "describe",
+ "caption": "a man riding a skateboard down the side of a road.",
+ "tags": [
+  "skateboard",
+  "person"
+ ],
+ "draft": "The man with long hair is skateboarding on a narrow road, wearing dark clothing. The street has yellow lines painted on it.",
+ "narration": "The man with long hair is skateboarding on a narrow road, wearing dark clothing. The street has yellow lines painted on it.",
+ "verification": {
+  "retries": 0,
+  "pruned": 0,
+  "flagged": []
+ },
+ "timings_s": {
+  "caption": 0.514,
+  "grounding": 0.159,
+  "llm": 0.915,
+  "verify": 0.001,
+  "tts": 0.187,
+  "total": 1.776
+ }
+}

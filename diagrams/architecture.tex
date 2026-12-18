@@ -1,0 +1,69 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning,fit,arrows.meta,backgrounds,calc}
+\renewcommand{\familydefault}{\sfdefault}
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily\footnotesize,
+  comp/.style={draw=black!70, rounded corners=2pt, fill=white, minimum height=9mm, minimum width=24mm, align=center, line width=0.5pt},
+  model/.style={draw=black!50, fill=black!4, rounded corners=1pt, font=\sffamily\tiny, align=center, minimum height=5mm, minimum width=24mm, inner sep=2pt},
+  layer/.style={draw=black!35, dashed, rounded corners=3pt, inner sep=5pt},
+  ltitle/.style={font=\sffamily\scriptsize\bfseries, text=black!70, anchor=north west, fill=white, inner sep=1pt},
+  flow/.style={-{Latex[length=2mm]}, line width=0.6pt},
+  lbl/.style={font=\sffamily\scriptsize\itshape, fill=white, inner sep=1pt}
+]
+% ---------- model services (fixed positions)
+\node[comp] (cap) at (0,0) {Captioner};
+\node[comp, right=3mm of cap] (gr) {Visual Grounder};
+\node[comp, right=3mm of gr] (nar) {Narrator\\[-1pt]\scriptsize prompt builder};
+\node[comp, right=3mm of nar, fill=black!10] (ver) {\textbf{Grounded}\\[-1pt]\textbf{Verifier (GNV)}};
+\node[comp, right=3mm of ver] (tts) {Speech\\[-1pt]Synthesiser};
+\node[model, below=2mm of cap] (m1) {BLIP-L / BLIP-B\\GIT-B / ViT-GPT2};
+\node[model, below=2mm of gr] (m2) {DETR-R50\\OpenCLIP ViT-L/14};
+\node[model, below=2mm of nar] (m3) {Qwen2.5-1.5B / 0.5B\\SmolLM2-1.7B};
+\node[model, below=2mm of ver] (m4) {COCO lexicon\\80 classes, 600+ forms};
+\node[model, below=2mm of tts] (m5) {MMS-VITS\\SpeechT5+HiFiGAN / SAPI5};
+
+% ---------- orchestration (spans the service row)
+\path (cap.west) -- (tts.east) coordinate[midway] (mid);
+\node[comp, fill=black!6, minimum width=132mm, anchor=south] (orch) at ($(mid)+(0,13mm)$)
+  {\textbf{Pipeline Orchestrator} \ (\texttt{VisionVoice.run})\\[-1pt]\scriptsize model registry $\cdot$ resident model cache $\cdot$ per-stage timing $\cdot$ seed control};
+
+% ---------- presentation
+\node[comp, minimum width=74mm, anchor=south west] (ui) at ($(orch.north west)+(0,11mm)$)
+  {Streamlit Web UI\\[-1pt]\scriptsize upload $\cdot$ mode/model selection $\cdot$ audio player $\cdot$ verification report};
+\node[comp, minimum width=50mm, anchor=south east] (cli) at ($(orch.north east)+(0,11mm)$)
+  {Experiment Harness\\[-1pt]\scriptsize batch evaluation scripts (E1--E5)};
+
+% ---------- runtime & storage
+\path (cap.west) -- (tts.east) coordinate[midway] (mid2);
+\node[comp, fill=black!6, minimum width=132mm, anchor=north] (rt) at ($(mid2 |- m3.south)+(0,-10mm)$)
+  {\textbf{Inference Runtime}: PyTorch 2.6 + CUDA 12.4 (FP16) \ $\vert$ \ CPU fallback (FP32)};
+\node[comp, below=4mm of rt.south west, anchor=north west, minimum width=64mm] (cache) {Local model store\\[-1pt]\scriptsize Hugging Face cache (offline)};
+\node[comp, below=4mm of rt.south east, anchor=north east, minimum width=64mm] (calib) {Calibration store\\[-1pt]\scriptsize class bias $b_o$, thresholds $\tau$};
+
+% ---------- layers
+\begin{scope}[on background layer]
+\node[layer, fit=(ui)(cli)] (L1) {};
+\node[layer, fit=(orch)] (L2) {};
+\node[layer, fit=(cap)(tts)(m1)(m5)] (L3) {};
+\node[layer, fit=(rt)(cache)(calib)] (L4) {};
+\end{scope}
+\node[ltitle] at ($(L1.north west)+(0,3.2mm)$) {PRESENTATION};
+\node[ltitle] at ($(L2.north west)+(0,3.2mm)$) {ORCHESTRATION};
+\node[ltitle] at ($(L3.north west)+(0,3.2mm)$) {MODEL SERVICES};
+\node[ltitle] at ($(L4.north west)+(0,3.2mm)$) {RUNTIME \& STORAGE};
+
+% ---------- interactions
+\draw[flow] (ui.south) -- (ui.south |- orch.north) node[lbl, midway, right=2pt] {image, settings};
+\draw[flow] (cli.south) -- (cli.south |- orch.north) node[lbl, midway, right=2pt] {batched requests};
+\foreach \s in {cap,gr,nar,tts} { \draw[flow, <->, black!60] (\s.north) -- (\s.north |- orch.south); }
+\draw[flow, <->, black!60] ([xshift=5mm]ver.north) -- ([xshift=5mm]ver.north |- orch.south);
+\draw[flow, black!45, dashed] (L3.south -| rt.north) -- (rt.north) node[lbl, midway, right=2pt] {tensors};
+\draw[flow, black!80] (cap.east) -- (gr.west);
+\draw[flow, black!80] (gr.east) -- (nar.west);
+\draw[flow, black!80] (nar.east) -- (ver.west);
+\draw[flow, black!80] (ver.east) -- (tts.west);
+\draw[flow, black!80, rounded corners] ([xshift=-5mm]ver.north) -- ++(0,3mm) -| node[lbl, pos=0.25, above]{regenerate with exclusions} (nar.north);
+\end{tikzpicture}
+\end{document}

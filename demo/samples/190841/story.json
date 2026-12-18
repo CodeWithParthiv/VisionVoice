@@ -1,0 +1,24 @@
+{
+ "image_id": 190841,
+ "mode": "story",
+ "caption": "a man riding a skateboard down the side of a road.",
+ "tags": [
+  "skateboard",
+  "person"
+ ],
+ "draft": "A skilled skateboarder glides effortlessly down a winding road, the sun casting golden light on his vibrant attire as he maneuvers with grace and confidence.",
+ "narration": "A skilled skateboarder glides effortlessly down a winding road, the sun casting golden light on his vibrant attire as he maneuvers with grace and confidence.",
+ "verification": {
+  "retries": 0,
+  "pruned": 0,
+  "flagged": []
+ },
+ "timings_s": {
+  "caption": 0.508,
+  "grounding": 0.159,
+  "llm": 1.008,
+  "verify": 0.001,
+  "tts": 0.2,
+  "total": 1.877
+ }
+}

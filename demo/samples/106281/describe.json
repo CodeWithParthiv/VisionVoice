@@ -1,0 +1,23 @@
+{
+ "image_id": 106281,
+ "mode": "describe",
+ "caption": "a train on a track near a train station.",
+ "tags": [
+  "train"
+ ],
+ "draft": "A sleek, modern train is visible on a single track, slowly making its way towards the platform at the train station. The tracks lead into the station building with signage indicating entry points to various areas within the station.",
+ "narration": "A sleek, modern train is visible on a single track, slowly making its way towards the platform at the train station. The tracks lead into the station building with signage indicating entry points to various areas within the station.",
+ "verification": {
+  "retries": 0,
+  "pruned": 0,
+  "flagged": []
+ },
+ "timings_s": {
+  "caption": 0.455,
+  "grounding": 0.161,
+  "llm": 1.487,
+  "verify": 0.002,
+  "tts": 0.457,
+  "total": 2.562
+ }
+}

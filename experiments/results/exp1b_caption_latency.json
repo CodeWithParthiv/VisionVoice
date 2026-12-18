@@ -1,0 +1,82 @@
+{
+ "env": {
+  "python": "3.12.4",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "os": "Windows-11-10.0.26200-SP0",
+  "time": "2026-11-16 21:55:16"
+ },
+ "power": {
+  "battery_status": "2",
+  "on_ac": true,
+  "gpu": "P3, 11.45 W, [N/A], 1237 MHz"
+ },
+ "rows": [
+  {
+   "model": "blip-base",
+   "device": "cuda",
+   "n": 100,
+   "mean_ms": 194.3,
+   "median_ms": 194.0,
+   "std_ms": 54.8
+  },
+  {
+   "model": "blip-base",
+   "device": "cpu",
+   "n": 20,
+   "mean_ms": 1905.0,
+   "median_ms": 1876.5,
+   "std_ms": 466.4
+  },
+  {
+   "model": "blip-large",
+   "device": "cuda",
+   "n": 100,
+   "mean_ms": 320.5,
+   "median_ms": 321.8,
+   "std_ms": 27.5
+  },
+  {
+   "model": "blip-large",
+   "device": "cpu",
+   "n": 20,
+   "mean_ms": 3683.1,
+   "median_ms": 3629.1,
+   "std_ms": 314.3
+  },
+  {
+   "model": "git-base-coco",
+   "device": "cuda",
+   "n": 100,
+   "mean_ms": 469.0,
+   "median_ms": 478.2,
+   "std_ms": 57.8
+  },
+  {
+   "model": "git-base-coco",
+   "device": "cpu",
+   "n": 20,
+   "mean_ms": 6276.2,
+   "median_ms": 6113.5,
+   "std_ms": 731.8
+  },
+  {
+   "model": "vit-gpt2",
+   "device": "cuda",
+   "n": 100,
+   "mean_ms": 120.7,
+   "median_ms": 121.0,
+   "std_ms": 16.1
+  },
+  {
+   "model": "vit-gpt2",
+   "device": "cpu",
+   "n": 20,
+   "mean_ms": 905.5,
+   "median_ms": 883.2,
+   "std_ms": 133.5
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+device,pipeline,load_s,resident_vram_MB,peak_vram_MB,rss_delta_MB,caption_s,grounding_s,llm_s,verify_s,tts_s,total_s,total_p95_s,audio_s
+cuda,baseline,6.5,3585,3752,1712,0.192,0.0,1.171,0.0,0.224,1.587,2.397,11.0
+cuda,visionvoice,7.2,3615,3925,-985,0.481,0.152,1.331,0.223,0.234,2.421,3.785,11.84
+cpu,baseline,4.1,0,0,5588,2.263,0.0,6.205,0.0,1.929,10.397,13.943,11.02
+cpu,visionvoice,4.1,0,0,804,7.221,0.681,6.156,0.002,1.906,15.966,20.966,10.86

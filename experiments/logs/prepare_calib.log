@@ -1,0 +1,21 @@
+0
+50
+retry 000000573626.jpg [WinError 10054] An existing connection was forcibly closed by the remote host
+retry 000000184400.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000184400.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000184400.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000184400.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000184400.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000184400.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000355169.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000355169.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000355169.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000355169.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000355169.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000355169.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+retry 000000289417.jpg <urlopen error [Errno 11001] getaddrinfo failed>
+100
+150
+200
+250
+done 300

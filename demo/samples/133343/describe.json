@@ -1,0 +1,26 @@
+{
+ "image_id": 133343,
+ "mode": "describe",
+ "caption": "a man wearing a tie and sunglasses.",
+ "tags": [
+  "tie",
+  "person"
+ ],
+ "draft": "The photograph shows a man, likely sitting at a desk with his hands resting on it, wearing a suit jacket and tie, looking down at some documents he's reading from. He has dark glasses perched on one nose.",
+ "narration": "The man in the photo is wearing a dark blue tie and has on sunglasses, positioned at the center of the image with his back to the camera.",
+ "verification": {
+  "retries": 1,
+  "pruned": 0,
+  "flagged": [
+   "dining table"
+  ]
+ },
+ "timings_s": {
+  "caption": 1.104,
+  "grounding": 0.377,
+  "llm": 1.726,
+  "verify": 1.061,
+  "tts": 0.487,
+  "total": 4.756
+ }
+}

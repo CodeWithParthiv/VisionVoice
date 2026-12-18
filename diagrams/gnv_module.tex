@@ -1,0 +1,37 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning,fit,arrows.meta,backgrounds,calc}
+\renewcommand{\familydefault}{\sfdefault}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+  box/.style={draw=black!70, rounded corners=2pt, fill=white, align=center, minimum height=8mm, minimum width=20mm},
+  data/.style={draw=black!45, fill=black!5, align=center, minimum height=6mm, inner sep=3pt, font=\sffamily\scriptsize},
+  flow/.style={-{Latex[length=1.8mm]}, line width=0.55pt}]
+% inputs
+\node[data] (img) at (0,0) {image $I$};
+\node[data, below=6mm of img] (cap) {caption $c$};
+\node[data, below=6mm of cap] (dr) {draft $d$};
+% components
+\node[box, right=10mm of img] (g) {Grounder\\[-1pt]\tiny $s_o(I)-b_o>\tau$};
+\node[box, right=10mm of cap] (lex1) {Lexical matcher\\[-1pt]\tiny $\Omega(\cdot)$};
+\node[box, right=10mm of dr] (lex2) {Lexical matcher\\[-1pt]\tiny $\Omega(\cdot)$};
+\node[box, right=12mm of $(g)!0.5!(lex1)$] (sup) {Support set\\[-1pt]$S = T \cup \Omega(c)$};
+\node[box, right=12mm of lex2] (men) {Mention set\\[-1pt]$M=\Omega(d)$};
+\node[box, right=10mm of $(sup)!0.5!(men)$, fill=black!8, minimum width=22mm] (diff) {\textbf{Unsupported}\\$U = M\setminus S$};
+\node[box, right=12mm of diff, yshift=-9mm] (regen) {Constrained\\regeneration};
+\node[box, right=12mm of diff, yshift=9mm] (prune) {Sentence\\pruning};
+\node[data, right=12mm of $(regen)!0.5!(prune)$] (out) {grounded\\narrative $d^\ast$};
+\draw[flow] (img) -- (g);
+\draw[flow] (cap) -- (lex1);
+\draw[flow] (dr) -- (lex2);
+\draw[flow] (g.east) -- node[above right=-1pt, font=\sffamily\tiny]{$T$} (sup.north west);
+\draw[flow] (lex1.east) -- (sup.south west);
+\draw[flow] (lex2) -- (men);
+\draw[flow] (sup.east) -- (diff.north west);
+\draw[flow] (men.east) -- (diff.south west);
+\draw[flow] (diff) -- node[below left, font=\sffamily\tiny]{$U\neq\emptyset,\ k<K$} (regen);
+\draw[flow] (diff) -- node[above left, font=\sffamily\tiny]{$U\neq\emptyset,\ k=K$} (prune);
+\draw[flow] (prune.east) -- (out.north west); \draw[flow] (diff.east) ++(0,0) -- node[above, font=\sffamily\tiny, pos=0.55]{$U=\emptyset$} (out.west);
+\draw[flow, dashed, black!60, rounded corners] (regen.south) -- ++(0,-6mm) -| node[pos=0.25, below, font=\sffamily\tiny]{new draft $d_{k+1}$: LLM re-prompted with ``never mention $U$''} (lex2.south);
+\end{tikzpicture}
+\end{document}

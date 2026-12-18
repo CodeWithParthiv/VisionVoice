@@ -1,0 +1,21 @@
+# Install CUDA torch first (adjust for your GPU/driver):
+#   pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+transformers==4.46.3
+accelerate
+open_clip_torch
+openai-whisper
+pycocoevalcap
+sentencepiece
+soundfile
+librosa
+jiwer
+pyttsx3
+streamlit
+numpy
+pandas
+matplotlib
+seaborn
+pillow
+pymupdf
+psutil
+hf_xet

@@ -1,0 +1,5 @@
+{'tts': 'mms-vits', 'device': 'cuda', 'n': 100, 'RTF': np.float64(0.053), 'RTF_std': np.float64(0.033), 'audio_s': np.float64(10.99), 'WER': np.float64(7.34), 'CER': np.float64(3.18), 'STOI': np.float64(0.992), 'PESQ': np.float64(3.6), 'SI-SDR': np.float64(24.69), 'WER_ci95': np.float64(1.42)}
+{'tts': 'mms-vits', 'device': 'cpu', 'n': 20, 'RTF': np.float64(0.274), 'RTF_std': np.float64(0.027), 'audio_s': np.float64(10.53)}
+{'tts': 'speecht5', 'device': 'cuda', 'n': 100, 'RTF': np.float64(0.427), 'RTF_std': np.float64(0.345), 'audio_s': np.float64(10.9), 'WER': np.float64(1.03), 'CER': np.float64(0.45), 'STOI': np.float64(0.999), 'PESQ': np.float64(4.06), 'SI-SDR': np.float64(28.52), 'WER_ci95': np.float64(0.55)}
+{'tts': 'speecht5', 'device': 'cpu', 'n': 20, 'RTF': np.float64(0.518), 'RTF_std': np.float64(0.017), 'audio_s': np.float64(10.39)}
+{'tts': 'sapi5', 'device': 'cpu', 'n': 100, 'RTF': np.float64(0.003), 'RTF_std': np.float64(0.001), 'audio_s': np.float64(10.69), 'WER': np.float64(0.86), 'CER': np.float64(0.27), 'STOI': np.float64(0.982), 'PESQ': np.float64(2.87), 'SI-SDR': np.float64(14.73), 'WER_ci95': np.float64(0.47)}

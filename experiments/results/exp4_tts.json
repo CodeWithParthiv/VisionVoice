@@ -1,0 +1,60 @@
+[
+ {
+  "tts": "mms-vits",
+  "device": "cuda",
+  "n": 100,
+  "RTF": 0.053,
+  "RTF_std": 0.033,
+  "audio_s": 10.99,
+  "WER": 7.34,
+  "CER": 3.18,
+  "STOI": 0.992,
+  "PESQ": 3.6,
+  "SI-SDR": 24.69,
+  "WER_ci95": 1.42
+ },
+ {
+  "tts": "mms-vits",
+  "device": "cpu",
+  "n": 20,
+  "RTF": 0.274,
+  "RTF_std": 0.027,
+  "audio_s": 10.53
+ },
+ {
+  "tts": "speecht5",
+  "device": "cuda",
+  "n": 100,
+  "RTF": 0.427,
+  "RTF_std": 0.345,
+  "audio_s": 10.9,
+  "WER": 1.03,
+  "CER": 0.45,
+  "STOI": 0.999,
+  "PESQ": 4.06,
+  "SI-SDR": 28.52,
+  "WER_ci95": 0.55
+ },
+ {
+  "tts": "speecht5",
+  "device": "cpu",
+  "n": 20,
+  "RTF": 0.518,
+  "RTF_std": 0.017,
+  "audio_s": 10.39
+ },
+ {
+  "tts": "sapi5",
+  "device": "cpu",
+  "n": 100,
+  "RTF": 0.003,
+  "RTF_std": 0.001,
+  "audio_s": 10.69,
+  "WER": 0.86,
+  "CER": 0.27,
+  "STOI": 0.982,
+  "PESQ": 2.87,
+  "SI-SDR": 14.73,
+  "WER_ci95": 0.47
+ }
+]

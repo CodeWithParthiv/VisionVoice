@@ -1,0 +1,25 @@
+{
+ "image_id": 568439,
+ "mode": "story",
+ "caption": "a double decker bus driving down a city street.",
+ "tags": [
+  "person",
+  "bus",
+  "backpack"
+ ],
+ "draft": "The old double-decker bus hummed past the bustling city streets, its windscreen wipers dancing in sync with the raindrops, as passengers huddled for shelter from the drizzle.",
+ "narration": "The old double-decker bus hummed past the bustling city streets, its windscreen wipers dancing in sync with the raindrops, as passengers huddled for shelter from the drizzle.",
+ "verification": {
+  "retries": 0,
+  "pruned": 0,
+  "flagged": []
+ },
+ "timings_s": {
+  "caption": 0.413,
+  "grounding": 0.152,
+  "llm": 1.32,
+  "verify": 0.002,
+  "tts": 0.199,
+  "total": 2.085
+ }
+}

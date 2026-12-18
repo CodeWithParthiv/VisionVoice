@@ -1,0 +1,24 @@
+{
+ "image_id": 474039,
+ "mode": "story",
+ "caption": "a baby laying next to a brown teddy bear.",
+ "tags": [
+  "teddy bear",
+  "person"
+ ],
+ "draft": "In the dim glow of a small bedside lamp, a tiny hand grasped gently around a plush, warm brown teddy bear, its eyes closed in peaceful slumber, as gentle sunlight filtered through the window, casting long shadows on the room's soft decor.",
+ "narration": "In the dim glow of a small bedside lamp, a tiny hand grasped gently around a plush, warm brown teddy bear, its eyes closed in peaceful slumber, as gentle sunlight filtered through the window, casting long shadows on the room's soft decor.",
+ "verification": {
+  "retries": 0,
+  "pruned": 0,
+  "flagged": []
+ },
+ "timings_s": {
+  "caption": 0.413,
+  "grounding": 0.168,
+  "llm": 1.769,
+  "verify": 0.002,
+  "tts": 0.302,
+  "total": 2.654
+ }
+}

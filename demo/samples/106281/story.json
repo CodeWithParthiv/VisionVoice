@@ -1,0 +1,23 @@
+{
+ "image_id": 106281,
+ "mode": "story",
+ "caption": "a train on a track near a train station.",
+ "tags": [
+  "train"
+ ],
+ "draft": "A lone passenger watches as the steam-engine locomotive rumbles slowly towards the platform, its wheels grinding softly against the iron tracks, casting long shadows over the quiet station.",
+ "narration": "A lone passenger watches as the steam-engine locomotive rumbles slowly towards the platform, its wheels grinding softly against the iron tracks, casting long shadows over the quiet station.",
+ "verification": {
+  "retries": 0,
+  "pruned": 0,
+  "flagged": []
+ },
+ "timings_s": {
+  "caption": 0.438,
+  "grounding": 0.175,
+  "llm": 1.18,
+  "verify": 0.002,
+  "tts": 0.229,
+  "total": 2.024
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "image_id": 131444,
+ "mode": "story",
+ "caption": "a man in a suit and tie is wearing a hat.",
+ "tags": [
+  "tie",
+  "person"
+ ],
+ "draft": "In the dimly lit office, the man in his tailored attire dons a stylish fedora, casting a confident gaze over the cluttered desk as he prepares for an important meeting.",
+ "narration": "The man in the suit and tie adjusts his hat as he walks confidently down the street, clutching his briefcase tightly.",
+ "verification": {
+  "retries": 1,
+  "pruned": 0,
+  "flagged": [
+   "dining table"
+  ]
+ },
+ "timings_s": {
+  "caption": 0.483,
+  "grounding": 0.14,
+  "llm": 1.272,
+  "verify": 0.887,
+  "tts": 0.138,
+  "total": 2.92
+ }
+}

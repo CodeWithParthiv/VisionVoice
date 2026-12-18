@@ -1,0 +1,28 @@
+{
+ "image_id": 131444,
+ "mode": "describe",
+ "caption": "a man in a suit and tie is wearing a hat.",
+ "tags": [
+  "tie",
+  "person"
+ ],
+ "draft": "The man in the suit and tie is sitting on a wooden bench, looking out at a street with buildings behind him. He is wearing a black fedora hat tilted slightly to one side.",
+ "narration": "A man in a suit and tie is wearing a hat..",
+ "verification": {
+  "retries": 2,
+  "pruned": 2,
+  "flagged": [
+   "bench",
+   "book",
+   "chair"
+  ]
+ },
+ "timings_s": {
+  "caption": 0.528,
+  "grounding": 0.148,
+  "llm": 1.318,
+  "verify": 3.297,
+  "tts": 0.089,
+  "total": 5.38
+ }
+}
