@@ -305,6 +305,54 @@ The experiments use a 50-word limit (the app defaults to 100) so the numbers abo
 
 ---
 
+## What failed and what I changed
+
+Every item below is backed by a file in this repo, so you can check it.
+
+**1. The original tool stopped working.** The starting point (BLIP → GPT-3.5 → online VITS) depended on
+two cloud APIs. The voice endpoint no longer responded, and GPT-3.5 needed a paid key.
+*Change:* moved every stage to local models (GIT-base, Qwen2.5, MMS-VITS/SpeechT5), so it runs offline on a laptop.
+
+**2. Giving the model more facts made it hallucinate more.** My first idea was to put the detector's
+object list into the prompt. That raised hallucination from 16.7% to 27.8% on stories and from 18.1% to
+34.6% on descriptions: the model started naming more objects, including wrong ones.
+Combining the list with the checker (10.3% / 18.9%) was still worse than the checker alone.
+*Change:* dropped the list from the default prompt and check the output afterwards instead (GNV only: 4.5% / 6.7%).
+Evidence: `experiments/results/exp3_narrative.csv`, `figures/fig_ablation_chair.png`.
+
+**3. CLIP was not reliable enough to act as the fact-checker.** At its best-F1 threshold CLIP had only
+54.9% precision; forcing high precision (80.0%) cut recall to 26.3%. A checker that is wrong half the time
+lets hallucinations through or deletes true sentences.
+*Change:* switched the default to DETR and picked its threshold for ≥ 90% target precision on a separate
+300-photo calibration split, so the test photos never tuned it (89.4% precision, 78.1% recall on the test set).
+Evidence: `experiments/results/exp2_grounding.csv`, `app/visionvoice/grounder_calibration.json`.
+
+**4. Asking the model to rewrite was not always enough.** Out of 500 descriptions, GNV flagged 83;
+rewriting fixed 70, but 13 still named a missing object after two tries (stories: 76 flagged, 8 left).
+*Change:* added a last step that deletes the sentences that still mention unsupported objects
+(see `demo/samples/131444`). Evidence: the `log` field in `experiments/results/narratives/*.jsonl`.
+
+**5. My hallucination score could have been grading its own homework.** GNV and the metric used the same
+object word list, so a drop might only mean "GNV agrees with itself".
+*Change:* re-scored everything with the original, independent CHAIR word list. The reduction holds
+(15.8% → 8.0% stories, 19.4% → 10.2% descriptions, p < 0.001). Evidence: `experiments/results/exp3c_stats.csv`.
+
+**6. Timing numbers changed depending on whether the laptop was plugged in.** On battery the GPU clocks
+down, which makes latency numbers unreliable.
+*Change:* wrote `experiments/scripts/power_state.py`; timing experiments wait for AC power and save the
+power and GPU state next to every result.
+
+**7. Smaller engineering failures along the way** (all visible in `experiments/logs/`):
+- The captioning experiment crashed at the end with `TypeError: Object of type float32 is not JSON serializable`
+  while saving results. Fixed in `common.py` by converting NumPy values before saving.
+- Model downloads failed on Windows with `WinError 1314` (no symlink permission) and dropped connections;
+  COCO photo downloads hit DNS errors. Added retry with back-off to both download scripts.
+- MMS-VITS is 6× faster than SpeechT5 but mispronounces rare words (7.3% vs 1.0% word error rate).
+  I kept it as the default for speed and left SpeechT5 one click away in the sidebar.
+- A free CPU server needs 15+ seconds per photo, so the live demo plays recorded outputs instead of running the models live.
+
+---
+
 ## Limitations
 
 - GNV checks **objects only** (80 COCO types). It does not check counts, colours, actions or positions.
